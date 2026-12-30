@@ -50,9 +50,8 @@ def main():
                 assert all(count <= len(subjects[subject]) for subject, count in counts.items())
             combinations += 1
 
-    script = (ROOT / "scripts/main.gd").read_text(encoding="utf-8")
-    assert 'Bank.for_subject(subject, selected_grade)' in script
-    assert not re.search(r"Bank\.for_subject\(subject\)", script)
+    manager = (ROOT / "scripts/core/run_manager.gd").read_text(encoding="utf-8")
+    assert 'repository.query(subject, profile.effective_grade(subject))' in manager
     assert total == 126
     print(f"PASS static: {total} questions, 6 grades, 3 subjects, {combinations} room arrangements")
     print("Godot parser, UI, combat execution and timing are NOT tested by this script.")

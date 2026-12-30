@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "bank_version": "0.4.0-draft",
+  "questions": [
+    {
+      "id": "math-g01-0001",
+      "subject": "math",
+      "grade": 1,
+      "knowledge_id": "math.g01.加法",
+      "type": "single_choice",
+      "type_label": "加法",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "3 + 5 = ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "3 加 5 等于 8。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g01-0002",
+      "subject": "math",
+      "grade": 1,
+      "knowledge_id": "math.g01.减法",
+      "type": "single_choice",
+      "type_label": "减法",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "9 - 4 = ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "9 去掉 4 还剩 5。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g01-0003",
+      "subject": "math",
+      "grade": 1,
+      "knowledge_id": "math.g01.比较大小",
+      "type": "single_choice",
+      "type_label": "比较大小",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "哪一个数最大？",
+      "options": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "18 比 12 和 15 都大。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g01-0004",
+      "subject": "math",
+      "grade": 1,
+      "knowledge_id": "math.g01.加法",
+      "type": "single_choice",
+      "type_label": "加法",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "10 + 6 = ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "60"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "一个十和六个一组成 16。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g01-0005",
+      "subject": "math",
+      "grade": 1,
+      "knowledge_id": "math.g01.简单应用题",
+      "type": "single_choice",
+      "type_label": "简单应用题",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "一共有 7 颗星，拿走 2 颗，还剩几颗？",
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "7 - 2 = 5。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g01-0006",
+      "subject": "math",
+      "grade": 1,
+      "knowledge_id": "math.g01.数字规律",
+      "type": "single_choice",
+      "type_label": "数字规律",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "2、3、4、（　）",
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "每次增加 1，下一个是 5。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g01-0007",
+      "subject": "math",
+      "grade": 1,
+      "knowledge_id": "math.g01.图形认识",
+      "type": "single_choice",
+      "type_label": "图形认识",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "圆形像下面哪种东西？",
+      "options": [
+        {
+          "id": "a",
+          "text": "硬币"
+        },
+        {
+          "id": "b",
+          "text": "书本"
+        },
+        {
+          "id": "c",
+          "text": "三角尺"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "硬币的正面通常是圆形。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    }
+  ]
+}

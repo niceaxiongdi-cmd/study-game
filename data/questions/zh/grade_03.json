@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "bank_version": "0.4.0-draft",
+  "questions": [
+    {
+      "id": "zh-g03-0001",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.句意理解",
+      "type": "single_choice",
+      "type_label": "句意理解",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“小草偷偷地从土里钻出来”描写什么？",
+      "options": [
+        {
+          "id": "a",
+          "text": "小草发芽"
+        },
+        {
+          "id": "b",
+          "text": "小草枯萎"
+        },
+        {
+          "id": "c",
+          "text": "小草被雪盖住"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "钻出来描写小草发芽。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g03-0002",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.近义词",
+      "type": "single_choice",
+      "type_label": "近义词",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“仔细”的近义词是什么？",
+      "options": [
+        {
+          "id": "a",
+          "text": "认真"
+        },
+        {
+          "id": "b",
+          "text": "马虎"
+        },
+        {
+          "id": "c",
+          "text": "快速"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "仔细和认真都表示用心。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g03-0003",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.成语理解",
+      "type": "single_choice",
+      "type_label": "成语理解",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“千山万水”主要形容什么？",
+      "options": [
+        {
+          "id": "a",
+          "text": "路途遥远"
+        },
+        {
+          "id": "b",
+          "text": "声音很大"
+        },
+        {
+          "id": "c",
+          "text": "时间很短"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "千山万水形容山水多、路途远。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g03-0004",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "草地上盛开着（　）的花朵。",
+      "options": [
+        {
+          "id": "a",
+          "text": "鲜艳"
+        },
+        {
+          "id": "b",
+          "text": "坚硬"
+        },
+        {
+          "id": "c",
+          "text": "安静"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "鲜艳用来形容花朵颜色明丽。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g03-0005",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.修辞认识",
+      "type": "single_choice",
+      "type_label": "修辞认识",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "哪个句子使用了比喻？",
+      "options": [
+        {
+          "id": "a",
+          "text": "月亮像小船。"
+        },
+        {
+          "id": "b",
+          "text": "月亮升起来了。"
+        },
+        {
+          "id": "c",
+          "text": "月亮很亮。"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "把月亮比作小船，属于比喻。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g03-0006",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.反义词",
+      "type": "single_choice",
+      "type_label": "反义词",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“诚实”的反义词是？",
+      "options": [
+        {
+          "id": "a",
+          "text": "虚伪"
+        },
+        {
+          "id": "b",
+          "text": "真诚"
+        },
+        {
+          "id": "c",
+          "text": "诚恳"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "虚伪与诚实的意思相反。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g03-0007",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.成语理解",
+      "type": "single_choice",
+      "type_label": "成语理解",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“手忙脚乱”指什么状态？",
+      "options": [
+        {
+          "id": "a",
+          "text": "慌乱无序"
+        },
+        {
+          "id": "b",
+          "text": "动作熟练"
+        },
+        {
+          "id": "c",
+          "text": "安静休息"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "手忙脚乱表示做事慌乱、没有条理。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    }
+  ]
+}

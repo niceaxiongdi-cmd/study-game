@@ -29,8 +29,12 @@ try {
     Assert-Exit 'Version check'
     python tests/m0_static.py
     Assert-Exit 'Static checks'
+    python tools/validate_question_bank.py
+    Assert-Exit 'JSON migration checks'
     & $godotExe --headless --path . --editor --import --quit
     Assert-Exit 'Editor import'
+    & $godotExe --headless --path . --script res://tests/m1_logic.gd
+    Assert-Exit 'M1 logic checks'
     & $godotExe --headless --path . --script res://tests/m0_smoke.gd
     Assert-Exit 'Six-grade smoke checks'
     if (-not $SkipLayout) {

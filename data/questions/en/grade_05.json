@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "bank_version": "0.4.0-draft",
+  "questions": [
+    {
+      "id": "en-g05-0001",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.语法填空",
+      "type": "single_choice",
+      "type_label": "语法填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "Tom usually ___ to school by bike.",
+      "options": [
+        {
+          "id": "a",
+          "text": "goes"
+        },
+        {
+          "id": "b",
+          "text": "go"
+        },
+        {
+          "id": "c",
+          "text": "going"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Tom 是第三人称单数，通常动作用 goes。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g05-0002",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "She is reading a book now. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "她正在读书。"
+        },
+        {
+          "id": "b",
+          "text": "她昨天读书。"
+        },
+        {
+          "id": "c",
+          "text": "她准备买书。"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "is reading 表示正在阅读。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g05-0003",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.时态理解",
+      "type": "single_choice",
+      "type_label": "时态理解",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "I visited my grandma yesterday. 表示什么？",
+      "options": [
+        {
+          "id": "a",
+          "text": "我昨天看望了奶奶。"
+        },
+        {
+          "id": "b",
+          "text": "我明天看望奶奶。"
+        },
+        {
+          "id": "c",
+          "text": "我经常看望奶奶。"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "yesterday 是昨天，visited 是过去式。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g05-0004",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.词语辨析",
+      "type": "single_choice",
+      "type_label": "词语辨析",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "选出表示“比……更高”的单词。",
+      "options": [
+        {
+          "id": "a",
+          "text": "taller than"
+        },
+        {
+          "id": "b",
+          "text": "tall"
+        },
+        {
+          "id": "c",
+          "text": "shorter than"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "taller 是 tall 的比较级。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g05-0005",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "Would you like some water? 表示什么？",
+      "options": [
+        {
+          "id": "a",
+          "text": "你想喝些水吗？"
+        },
+        {
+          "id": "b",
+          "text": "你已经喝水了吗？"
+        },
+        {
+          "id": "c",
+          "text": "水在哪里？"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Would you like 用于礼貌询问意愿。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g05-0006",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.语法填空",
+      "type": "single_choice",
+      "type_label": "语法填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "There ___ some milk in the glass.",
+      "options": [
+        {
+          "id": "a",
+          "text": "is"
+        },
+        {
+          "id": "b",
+          "text": "are"
+        },
+        {
+          "id": "c",
+          "text": "am"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "milk 是不可数名词，使用 is。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g05-0007",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.方位理解",
+      "type": "single_choice",
+      "type_label": "方位理解",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "The bus stop is next to the park. 表示什么？",
+      "options": [
+        {
+          "id": "a",
+          "text": "车站在公园旁。"
+        },
+        {
+          "id": "b",
+          "text": "公园在车站里。"
+        },
+        {
+          "id": "c",
+          "text": "车站离公园很远。"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "next to 表示紧挨着、在旁边。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    }
+  ]
+}

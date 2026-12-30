@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "bank_version": "0.4.0-draft",
+  "questions": [
+    {
+      "id": "zh-g04-0001",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.修辞辨析",
+      "type": "single_choice",
+      "type_label": "修辞辨析",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“教室里安静得连针掉地上都能听见”是什么修辞？",
+      "options": [
+        {
+          "id": "a",
+          "text": "夸张"
+        },
+        {
+          "id": "b",
+          "text": "比喻"
+        },
+        {
+          "id": "c",
+          "text": "排比"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "强调安静的程度，用了夸张。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g04-0002",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.关联词填空",
+      "type": "single_choice",
+      "type_label": "关联词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "因为下雨，（　）比赛推迟了。",
+      "options": [
+        {
+          "id": "a",
+          "text": "所以"
+        },
+        {
+          "id": "b",
+          "text": "但是"
+        },
+        {
+          "id": "c",
+          "text": "或者"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "因为与所以构成因果关系。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g04-0003",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.成语理解",
+      "type": "single_choice",
+      "type_label": "成语理解",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“坚持不懈”最接近哪个意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "持续努力"
+        },
+        {
+          "id": "b",
+          "text": "轻易放弃"
+        },
+        {
+          "id": "c",
+          "text": "随意尝试"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "坚持不懈指一直努力、不松懈。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g04-0004",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "这幅画非常（　），色彩丰富。",
+      "options": [
+        {
+          "id": "a",
+          "text": "生动"
+        },
+        {
+          "id": "b",
+          "text": "寒冷"
+        },
+        {
+          "id": "c",
+          "text": "坚固"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "生动表示形象鲜活、有感染力。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g04-0005",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.修辞辨析",
+      "type": "single_choice",
+      "type_label": "修辞辨析",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“风轻轻地抚摸着我的脸”用了什么修辞？",
+      "options": [
+        {
+          "id": "a",
+          "text": "拟人"
+        },
+        {
+          "id": "b",
+          "text": "反问"
+        },
+        {
+          "id": "c",
+          "text": "夸张"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "把风写得像人一样会抚摸，是拟人。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g04-0006",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.句意理解",
+      "type": "single_choice",
+      "type_label": "句意理解",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“他虽然失败了，但是没有灰心”强调什么？",
+      "options": [
+        {
+          "id": "a",
+          "text": "面对失败仍坚持"
+        },
+        {
+          "id": "b",
+          "text": "失败后放弃"
+        },
+        {
+          "id": "c",
+          "text": "从未失败"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "虽然与但是表示转折，强调不灰心。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g04-0007",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.词语辨析",
+      "type": "single_choice",
+      "type_label": "词语辨析",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "下列哪组词是近义词？",
+      "options": [
+        {
+          "id": "a",
+          "text": "勇敢、英勇"
+        },
+        {
+          "id": "b",
+          "text": "宽阔、狭窄"
+        },
+        {
+          "id": "c",
+          "text": "快、慢"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "勇敢与英勇意思相近。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    }
+  ]
+}

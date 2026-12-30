@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "bank_version": "0.4.0-draft",
+  "questions": [
+    {
+      "id": "zh-g06-0001",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.句意理解",
+      "type": "single_choice",
+      "type_label": "句意理解",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“即使遇到挫折，他也没有放弃”强调什么？",
+      "options": [
+        {
+          "id": "a",
+          "text": "面对困难仍坚持"
+        },
+        {
+          "id": "b",
+          "text": "遇到困难就放弃"
+        },
+        {
+          "id": "c",
+          "text": "从未遇到困难"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "即使……也……表示让步，突出坚持。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g06-0002",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.关联词理解",
+      "type": "single_choice",
+      "type_label": "关联词理解",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“他不是不努力，而是方法不够合适”强调什么？",
+      "options": [
+        {
+          "id": "a",
+          "text": "需要调整方法"
+        },
+        {
+          "id": "b",
+          "text": "完全不努力"
+        },
+        {
+          "id": "c",
+          "text": "只需要更努力"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "不是……而是……纠正前一种判断。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g06-0003",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.名句理解",
+      "type": "single_choice",
+      "type_label": "名句理解",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“海纳百川，有容乃大”启示我们什么？",
+      "options": [
+        {
+          "id": "a",
+          "text": "学会包容"
+        },
+        {
+          "id": "b",
+          "text": "只追求速度"
+        },
+        {
+          "id": "c",
+          "text": "拒绝不同意见"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这句话用大海容纳百川比喻包容。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g06-0004",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.修辞辨析",
+      "type": "single_choice",
+      "type_label": "修辞辨析",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "哪句话使用了反问？",
+      "options": [
+        {
+          "id": "a",
+          "text": "难道我们不该努力吗？"
+        },
+        {
+          "id": "b",
+          "text": "我们为什么努力？"
+        },
+        {
+          "id": "c",
+          "text": "我们正在努力。"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "反问用疑问形式表达确定的意思。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g06-0005",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.成语理解",
+      "type": "single_choice",
+      "type_label": "成语理解",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“事半功倍”的意思是？",
+      "options": [
+        {
+          "id": "a",
+          "text": "用较少努力获较大成效"
+        },
+        {
+          "id": "b",
+          "text": "花费时间越多越好"
+        },
+        {
+          "id": "c",
+          "text": "努力与效果毫无关系"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "事半功倍形容方法得当、效率高。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g06-0006",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.阅读理解",
+      "type": "single_choice",
+      "type_label": "阅读理解",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“他先查资料，再整理观点，最后写成文章”按什么顺序叙述？",
+      "options": [
+        {
+          "id": "a",
+          "text": "事情发展顺序"
+        },
+        {
+          "id": "b",
+          "text": "空间顺序"
+        },
+        {
+          "id": "c",
+          "text": "倒叙"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "先、再、最后表示事情的先后发展。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g06-0007",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.表达理解",
+      "type": "single_choice",
+      "type_label": "表达理解",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“语言简洁而准确”强调表达的什么特点？",
+      "options": [
+        {
+          "id": "a",
+          "text": "清楚且不冗长"
+        },
+        {
+          "id": "b",
+          "text": "篇幅越长越好"
+        },
+        {
+          "id": "c",
+          "text": "词语越难越好"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "简洁是简明，准确是符合事实和意思。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    }
+  ]
+}

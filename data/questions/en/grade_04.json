@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "bank_version": "0.4.0-draft",
+  "questions": [
+    {
+      "id": "en-g04-0001",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.be 动词填空",
+      "type": "single_choice",
+      "type_label": "be 动词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "He ___ my friend.",
+      "options": [
+        {
+          "id": "a",
+          "text": "is"
+        },
+        {
+          "id": "b",
+          "text": "am"
+        },
+        {
+          "id": "c",
+          "text": "are"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "主语 He 是第三人称单数，用 is。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g04-0002",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.疑问句翻译",
+      "type": "single_choice",
+      "type_label": "疑问句翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "Where is my bag? 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "我的书包在哪里？"
+        },
+        {
+          "id": "b",
+          "text": "我的书包是什么？"
+        },
+        {
+          "id": "c",
+          "text": "你有书包吗？"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Where 用于询问地点。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g04-0003",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "There are two cats. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "有两只猫。"
+        },
+        {
+          "id": "b",
+          "text": "有一只猫。"
+        },
+        {
+          "id": "c",
+          "text": "猫在这里。"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "There are 表示有，two cats 是两只猫。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g04-0004",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.短句理解",
+      "type": "single_choice",
+      "type_label": "短句理解",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "I get up at seven. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "我七点起床。"
+        },
+        {
+          "id": "b",
+          "text": "我七点睡觉。"
+        },
+        {
+          "id": "c",
+          "text": "我七点吃饭。"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "get up 表示起床，at seven 是七点。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g04-0005",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.疑问句翻译",
+      "type": "single_choice",
+      "type_label": "疑问句翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "What colour is it? 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "它是什么颜色？"
+        },
+        {
+          "id": "b",
+          "text": "它在哪里？"
+        },
+        {
+          "id": "c",
+          "text": "它有多大？"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "What colour 用来询问颜色。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g04-0006",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "We ___ in the library.",
+      "options": [
+        {
+          "id": "a",
+          "text": "are"
+        },
+        {
+          "id": "b",
+          "text": "am"
+        },
+        {
+          "id": "c",
+          "text": "is"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "主语 We 是复数，搭配 are。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g04-0007",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "It is cold today. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "今天很冷。"
+        },
+        {
+          "id": "b",
+          "text": "今天很热。"
+        },
+        {
+          "id": "c",
+          "text": "今天有雨。"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "cold 表示冷，today 表示今天。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    }
+  ]
+}

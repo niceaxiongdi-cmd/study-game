@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "bank_version": "0.4.0-draft",
+  "questions": [
+    {
+      "id": "zh-g05-0001",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.关联词理解",
+      "type": "single_choice",
+      "type_label": "关联词理解",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“读书不仅能增长知识，还能开阔眼界”用了哪种关系？",
+      "options": [
+        {
+          "id": "a",
+          "text": "递进"
+        },
+        {
+          "id": "b",
+          "text": "转折"
+        },
+        {
+          "id": "c",
+          "text": "选择"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "不仅……还……表示意思进一步加强。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g05-0002",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.成语寓意",
+      "type": "single_choice",
+      "type_label": "成语寓意",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“水滴石穿”告诉我们什么道理？",
+      "options": [
+        {
+          "id": "a",
+          "text": "坚持能取得成果"
+        },
+        {
+          "id": "b",
+          "text": "速度越快越好"
+        },
+        {
+          "id": "c",
+          "text": "遇事应放弃"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "长期坚持能够取得成果。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g05-0003",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.句意理解",
+      "type": "single_choice",
+      "type_label": "句意理解",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“他心里像打翻了五味瓶”表现什么？",
+      "options": [
+        {
+          "id": "a",
+          "text": "心情复杂"
+        },
+        {
+          "id": "b",
+          "text": "口渴难忍"
+        },
+        {
+          "id": "c",
+          "text": "心情平静"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "五味瓶比喻多种复杂感受。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g05-0004",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.关联词填空",
+      "type": "single_choice",
+      "type_label": "关联词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "（　）困难很大，他（　）坚持完成任务。",
+      "options": [
+        {
+          "id": "a",
+          "text": "即使、也"
+        },
+        {
+          "id": "b",
+          "text": "因为、所以"
+        },
+        {
+          "id": "c",
+          "text": "只有、才"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "即使……也……表示让步关系。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g05-0005",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.词语运用",
+      "type": "single_choice",
+      "type_label": "词语运用",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“雄伟”更适合形容什么？",
+      "options": [
+        {
+          "id": "a",
+          "text": "高大的建筑"
+        },
+        {
+          "id": "b",
+          "text": "轻盈的羽毛"
+        },
+        {
+          "id": "c",
+          "text": "细小的沙粒"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "雄伟常形容规模宏大、气势壮观。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g05-0006",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.句意理解",
+      "type": "single_choice",
+      "type_label": "句意理解",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“书山有路勤为径”强调什么？",
+      "options": [
+        {
+          "id": "a",
+          "text": "勤奋学习"
+        },
+        {
+          "id": "b",
+          "text": "走路要快"
+        },
+        {
+          "id": "c",
+          "text": "书架很高"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这句话以书山比喻学习，强调勤奋。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g05-0007",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.修辞辨析",
+      "type": "single_choice",
+      "type_label": "修辞辨析",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "哪一句属于排比？",
+      "options": [
+        {
+          "id": "a",
+          "text": "爱读书、爱思考、爱探索。"
+        },
+        {
+          "id": "b",
+          "text": "月亮像小船。"
+        },
+        {
+          "id": "c",
+          "text": "风在唱歌。"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "三个结构相似的短语排列，构成排比。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "bank_version": "0.4.0-draft",
+  "questions": [
+    {
+      "id": "math-g05-0001",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.分数加法",
+      "type": "single_choice",
+      "type_label": "分数加法",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "1/2 + 1/4 = ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/4"
+        },
+        {
+          "id": "b",
+          "text": "2/6"
+        },
+        {
+          "id": "c",
+          "text": "2/4"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "1/2=2/4，所以和为 3/4。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g05-0002",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.小数乘法",
+      "type": "single_choice",
+      "type_label": "小数乘法",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "2.5 × 4 = ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "100"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "2.5 乘 4 等于 10。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g05-0003",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.小数除法",
+      "type": "single_choice",
+      "type_label": "小数除法",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "7.2 ÷ 0.9 = ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "0.8"
+        },
+        {
+          "id": "c",
+          "text": "80"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "同乘 10，72÷9=8。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g05-0004",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.立体图形",
+      "type": "single_choice",
+      "type_label": "立体图形",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "边长 3 厘米的正方体体积？",
+      "options": [
+        {
+          "id": "a",
+          "text": "27 立方厘米"
+        },
+        {
+          "id": "b",
+          "text": "9 立方厘米"
+        },
+        {
+          "id": "c",
+          "text": "18 立方厘米"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "3×3×3=27。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g05-0005",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.公倍数",
+      "type": "single_choice",
+      "type_label": "公倍数",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "4 和 6 的最小公倍数是？",
+      "options": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "24"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "12 是 4 与 6 的最小正公倍数。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g05-0006",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.简单方程",
+      "type": "single_choice",
+      "type_label": "简单方程",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "x + 7 = 15，x = ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "等式两边减 7，得到 x=8。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g05-0007",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.面积",
+      "type": "single_choice",
+      "type_label": "面积",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "底 8 厘米、高 5 厘米的平行四边形面积？",
+      "options": [
+        {
+          "id": "a",
+          "text": "40 平方厘米"
+        },
+        {
+          "id": "b",
+          "text": "20 平方厘米"
+        },
+        {
+          "id": "c",
+          "text": "13 平方厘米"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "平行四边形面积=底×高=40。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-# 星芽冒险：知识森林（原型 0.3.1）
+# 星芽冒险：知识森林（开发版 0.4.0）
 
 原创小学语文、数学、英语学习向横版像素 Roguelite。Godot 4.x / GDScript。
 
@@ -27,10 +27,16 @@
 
 - project.godot
 - scenes/main.tscn
-- scripts/main.gd
-- scripts/question_bank.gd
-- 游戏策划.md"# study-game" 
-"# study-game" 
+- scripts/main.gd：主场景协调与界面绑定
+- scripts/core/：年级、局状态机、随机数和流程管理
+- scripts/learning/：题库加载与判题服务
+- scripts/battle/、scripts/roguelite/：战斗表现与奖励
+- scripts/ui/：年级选择、题目、反馈、奖励和结算组件
+- data/questions/：18份按科目、年级分类的 JSON（126道 draft 示例题）
+- scripts/question_bank.gd：保留原题库用于迁移验证
+- tools/、tests/：题库迁移、校验和回归测试
+- 游戏策划.md
+
 
 ## M0 实机验收
 
@@ -40,4 +46,9 @@
 
     .\tests\run_m0.ps1 -Godot "C:\Users\c\Desktop\Godot_v4.8-stable_win64_console.exe"
 
-详见 M0测试记录.md；需求与技术文档的 v0.3 基线描述保留历史口径，最新运行状态以验收记录与开发计划为准。下一阶段 M1（D1-01）。
+详见 M0测试记录.md；需求与技术文档的 v0.3 基线描述保留历史口径，最新运行状态以验收记录与开发计划为准。M0 历史记录结束。
+## M1 模块化验收（v0.4.0）
+
+2026-12-30：题库迁移及96种房间组合校验通过；逻辑测试零失败；六年级实机 UI 回归共78道题；两个窗口尺寸各133项布局检查通过。上方一键测试命令已同时执行 M1 校验，详见 M1测试记录.md。
+
+题库是未审核示例数据，当前开发版显式允许加载 draft；正式题库模式默认排除 draft。M1 实现内存暂停状态，持久存档与暂停界面属于 M2。下一项：D2-01 学习数据模型。

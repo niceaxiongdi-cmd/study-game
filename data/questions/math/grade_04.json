@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "bank_version": "0.4.0-draft",
+  "questions": [
+    {
+      "id": "math-g04-0001",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.乘法",
+      "type": "single_choice",
+      "type_label": "乘法",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "125 × 8 = ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1000"
+        },
+        {
+          "id": "b",
+          "text": "800"
+        },
+        {
+          "id": "c",
+          "text": "900"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "125×8=1000。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g04-0002",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.小数加法",
+      "type": "single_choice",
+      "type_label": "小数加法",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "3.5 + 2.4 = ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5.9"
+        },
+        {
+          "id": "b",
+          "text": "5.7"
+        },
+        {
+          "id": "c",
+          "text": "6.9"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "小数点对齐相加，得到 5.9。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g04-0003",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.除法",
+      "type": "single_choice",
+      "type_label": "除法",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "720 ÷ 90 = ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "80"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "720÷90=72÷9=8。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g04-0004",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.简便运算",
+      "type": "single_choice",
+      "type_label": "简便运算",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "25 × 4 × 7 = ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "700"
+        },
+        {
+          "id": "b",
+          "text": "175"
+        },
+        {
+          "id": "c",
+          "text": "100"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "先算 25×4=100，再乘 7。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g04-0005",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.图形知识",
+      "type": "single_choice",
+      "type_label": "图形知识",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "三角形的内角和是多少度？",
+      "options": [
+        {
+          "id": "a",
+          "text": "180°"
+        },
+        {
+          "id": "b",
+          "text": "90°"
+        },
+        {
+          "id": "c",
+          "text": "360°"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "平面三角形的内角和为 180°。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g04-0006",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.小数认识",
+      "type": "single_choice",
+      "type_label": "小数认识",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "4.08 中的 8 表示几个什么？",
+      "options": [
+        {
+          "id": "a",
+          "text": "8 个百分之一"
+        },
+        {
+          "id": "b",
+          "text": "8 个十分之一"
+        },
+        {
+          "id": "c",
+          "text": "8 个一"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "小数点右边第二位是百分位。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g04-0007",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.小数减法",
+      "type": "single_choice",
+      "type_label": "小数减法",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "6.2 - 1.7 = ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4.5"
+        },
+        {
+          "id": "b",
+          "text": "5.5"
+        },
+        {
+          "id": "c",
+          "text": "4.9"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "小数点对齐相减，6.2-1.7=4.5。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    }
+  ]
+}

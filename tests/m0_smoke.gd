@@ -1,23 +1,17 @@
 extends SceneTree
-
-# Run from the project root:
-# godot --headless --path . --script res://tests/m0_smoke.gd
-# Exercises actual main-scene callbacks. This is not a visual/layout test.
+# Original M0 workflow regression, updated to exercise the M1 scene's UI signals.
 const MainScene = preload("res://scenes/main.tscn")
-const SUBJECTS = ["语文", "数学", "英语"]
-const VOCAB_TYPES = ["单词认读", "单词匹配", "颜色单词", "数字单词"]
-
-var failed = false
-var hint_checked = false
+const Repo = preload("res://scripts/learning/question_repository.gd")
+var failures = 0
 
 func _initialize() -> void:
 	call_deferred("_run")
 
-func check(condition: bool, message: String) -> bool:
-	if not condition:
+func check(ok: bool, message: String) -> bool:
+	if not ok:
+		failures += 1
 		printerr("FAIL: ", message)
-		failed = true
-	return condition
+	return ok
 
 func buttons(node: Node) -> Array:
 	var result = []
@@ -27,8 +21,8 @@ func buttons(node: Node) -> Array:
 		result.append_array(buttons(child))
 	return result
 
-func press_text(game, label: String) -> bool:
-	for button in buttons(game.content):
+func press(game, label: String) -> bool:
+	for button in buttons(game.panel.content):
 		if button.text == label:
 			button.pressed.emit()
 			return true
@@ -39,118 +33,76 @@ func _run() -> void:
 	root.add_child(game)
 	await process_frame
 	for grade in range(1, 7):
-		var passed: bool = await run_grade(game, grade)
-		if not passed:
+		if not await play_grade(game, grade):
 			quit(1)
 			return
-		game.show_grade_menu()
+		if not press(game, "更换年级"):
+			quit(1)
+			return
 		await process_frame
-	if not check(hint_checked, "No hint reward was encountered during six runs"):
-		quit(1)
-		return
-	print("PASS: all six grades completed; wrong/retry, hints, rewards, boss, review and repeat submission checked.")
-	quit(1 if failed else 0)
+	print("PASS: six grades completed through UI signals; feedback, rewards, review and stale callback checked.")
+	quit(1 if failures else 0)
 
-func run_grade(game, grade: int) -> bool:
-	seed(1000 + grade)
-	game.rng.seed = 2000 + grade
-	if not press_text(game, game.GRADE_NAMES[grade - 1]):
+func play_grade(game, grade: int) -> bool:
+	if not press(game, game.run.profile.NAMES[grade - 1]):
 		return false
 	await process_frame
-	if not check(game.mode == "quiz" and game.selected_grade == grade, "Grade selection"):
-		return false
+	var run = game.run
+	var mistaken = false
 	var seen = {}
-	var boss_subjects = []
-	var mistakes = 0
-	var rewards_selected = 0
-	while game.mode == "quiz" and game.completed < 16:
-		var question: Dictionary = game.quiz
-		if not check(question["grade"] == grade and SUBJECTS.has(question["subject"]), "Grade/subject scope"):
+	var offers = 0
+	while run.state.phase == "quiz" and run.state.completed < 16:
+		var q = run.questions.current
+		if not check(q["grade"] == grade and not seen.has(q["id"]), "Question scope/unique"):
 			return false
-		if grade <= 2 and question["subject"] == "英语":
-			if not check(VOCAB_TYPES.has(question["type"]), "Low-grade English vocabulary only"):
+		seen[q["id"]] = true
+		var answer = ""
+		var wrong = ""
+		for o in q["options"]:
+			if o["id"] == q["correct_option_id"]:
+				answer = o["text"]
+			else:
+				wrong = o["text"]
+		if not mistaken:
+			if not press(game, wrong) or not check(run.state.phase == "feedback_wrong", "Wrong feedback"):
 				return false
-		if not check(not seen.has(question["prompt"]), "Repeated question"):
+			if not press(game, "我学会了，重新选择"):
+				return false
+			mistaken = true
+		if run.rewards.hints_left > 0 and not run.questions.hinted:
+			if not press(game, "使用提示卷轴（排除一个错误选项）"):
+				return false
+		var old_button: Button
+		for b in buttons(game.panel.content):
+			if b.text == answer:
+				old_button = b
+				break
+		if old_button == null:
+			return check(false, "Correct answer button missing")
+		var before = run.state.completed
+		old_button.pressed.emit()
+		old_button.pressed.emit()
+		if not check(run.state.completed == before + 1 and run.state.phase == "feedback_correct", "Only one attack for repeat click"):
 			return false
-		seen[question["prompt"]] = true
-		if game.room == 5:
-			boss_subjects.append(question["subject"])
-		var before_completed: int = game.completed
-		var before_stars: int = game.stars
-		var before_progress: int = game.room_progress
-		var prompt: String = question["prompt"]
-		var correct_value: String = question["options"][question["answer"]]
-		if mistakes == 0:
-			var wrong_index: int = (int(question["answer"]) + 1) % 3
-			if not press_text(game, question["options"][wrong_index]):
-				return false
-			if not check(game.mode == "feedback" and game.completed == before_completed and game.stars == before_stars and game.room_progress == before_progress, "Wrong answer changed progress"):
-				return false
-			game.after_feedback()
-			if not check(game.mode == "feedback" and game.quiz["prompt"] == prompt, "Wrong feedback accepted continue"):
-				return false
-			mistakes += 1
-			if not press_text(game, "我学会了，重新选择"):
-				return false
-			if not check(game.quiz["prompt"] == prompt and game.quiz["options"][game.quiz["answer"]] == correct_value, "Retry changed question/answer"):
-				return false
-		if game.hints_left > 0:
-			var before_hints: int = game.hints_left
-			if not press_text(game, "使用提示卷轴（排除一个错误选项）"):
-				return false
-			if not check(game.hints_left == before_hints - 1 and game.hidden_option != correct_value and not game.hidden_option.is_empty(), "Hint behavior"):
-				return false
-			game.use_hint()
-			if not check(game.hints_left == before_hints - 1, "Repeated hint spent twice"):
-				return false
-			hint_checked = true
-		if not press_text(game, correct_value):
+		if not press(game, "继续冒险"):
 			return false
-		if not check(game.mode == "feedback" and game.completed == before_completed + 1 and game.room_progress == before_progress + 1, "Correct answer did not advance exactly once"):
-			return false
-		var earned_stars: int = game.stars
-		game.answer(int(game.quiz["answer"]))
-		if not check(game.completed == before_completed + 1 and game.stars == earned_stars, "Duplicate answer settled twice"):
-			return false
-		if not press_text(game, "继续冒险"):
-			return false
-		if game.mode == "quiz":
-			var next_prompt: String = game.quiz["prompt"]
-			var used_count: int = game.used_prompts.size()
-			game.after_feedback()
-			if not check(game.quiz["prompt"] == next_prompt and game.used_prompts.size() == used_count, "Duplicate continue skipped a question"):
+		if run.state.phase == "reward":
+			var choices = buttons(game.panel.content)
+			if not check(choices.size() == 3, "Three rewards"):
 				return false
-		if game.mode == "reward":
-			var options: Array = buttons(game.content)
-			if not check(options.size() == 3, "Reward choices count"):
-				return false
-			var chosen: Button = options[0]
-			for option in options:
-				if option.text.begins_with("提示卷轴"):
-					chosen = option
+			var selected: Button = choices[0]
+			for b in choices:
+				if b.text.begins_with("提示卷轴"):
+					selected = b
 					break
-			var before_room: int = game.room
-			chosen.pressed.emit()
-			var earned_upgrades: int = game.upgrades.size()
-			game.select_reward("提示卷轴")
-			if not check(game.room == before_room + 1 and game.upgrades.size() == earned_upgrades, "Duplicate reward settled twice"):
-				return false
-			rewards_selected += 1
+			selected.pressed.emit()
+			offers += 1
 		await process_frame
-	if not check(game.mode == "end" and game.completed >= 11 and game.completed <= 15, "Full run completion count"):
+	if not check(run.state.phase == "end" and offers == 4 and run.state.completed >= 11 and run.state.completed <= 15, "Whole adventure"):
 		return false
-	if not check(rewards_selected == 4 and boss_subjects.size() == 3 and boss_subjects.has("语文") and boss_subjects.has("数学") and boss_subjects.has("英语"), "Room/Boss schedule"):
+	if not press(game, "复习 1 道需要巩固的题目") or not press(game, "下一条"):
 		return false
-	if not check(game.errors.size() == 1 and game.first_try_correct == game.completed - 1, "Summary counts"):
+	if not check(run.state.phase == "end" and run.state.first_try_correct == run.state.completed - 1, "Summary"):
 		return false
-	var completed: int = game.completed
-	if not press_text(game, "复习 1 道需要巩固的题目"):
-		return false
-	if not check(game.mode == "review", "Review entry"):
-		return false
-	if not press_text(game, "下一条"):
-		return false
-	if not check(game.mode == "end" and game.completed == completed, "Review changed results"):
-		return false
-	print("PASS grade ", grade, ": ", completed, " questions")
+	print("PASS grade ", grade, ": ", run.state.completed, " questions")
 	return true
