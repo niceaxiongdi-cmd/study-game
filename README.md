@@ -30,3 +30,4 @@
 - scripts/main.gd
 - scripts/question_bank.gd
 - 游戏策划.md"# study-game" 
+"# study-game" 
