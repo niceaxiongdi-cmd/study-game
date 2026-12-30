@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "bank_version": "0.4.0-draft",
+  "bank_version": "0.6.1-draft",
   "questions": [
     {
       "id": "en-g04-0001",
@@ -211,6 +211,459 @@
       "image_key": null,
       "audio_key": null,
       "status": "draft"
+    },
+    {
+      "id": "en-g04-0008",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "Where is my book? 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "我的书在哪里"
+        },
+        {
+          "id": "b",
+          "text": "我的书是什么"
+        },
+        {
+          "id": "c",
+          "text": "你的书在哪里"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：我的书在哪里。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g04-0009",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "I can swim. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "我会游泳"
+        },
+        {
+          "id": "b",
+          "text": "我会唱歌"
+        },
+        {
+          "id": "c",
+          "text": "我不能游泳"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：我会游泳。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g04-0010",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "She is my sister. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "她是我的姐姐或妹妹"
+        },
+        {
+          "id": "b",
+          "text": "他是我的哥哥"
+        },
+        {
+          "id": "c",
+          "text": "她是我的老师"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：她是我的姐姐或妹妹。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g04-0011",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "What time is it? 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "现在几点"
+        },
+        {
+          "id": "b",
+          "text": "今天星期几"
+        },
+        {
+          "id": "c",
+          "text": "天气怎么样"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：现在几点。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g04-0012",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "It is on the desk. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "它在桌子上"
+        },
+        {
+          "id": "b",
+          "text": "它在桌子下"
+        },
+        {
+          "id": "c",
+          "text": "它在书包里"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：它在桌子上。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g04-0013",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "There are two birds. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "有两只鸟"
+        },
+        {
+          "id": "b",
+          "text": "有三只鸟"
+        },
+        {
+          "id": "c",
+          "text": "有两条鱼"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：有两只鸟。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g04-0014",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "Please sit down. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "请坐下"
+        },
+        {
+          "id": "b",
+          "text": "请站起来"
+        },
+        {
+          "id": "c",
+          "text": "请打开门"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：请坐下。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g04-0015",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "He likes music. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "他喜欢音乐"
+        },
+        {
+          "id": "b",
+          "text": "他喜欢数学"
+        },
+        {
+          "id": "c",
+          "text": "他会游泳"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：他喜欢音乐。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g04-0016",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.选词填空",
+      "type": "word_fill",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "He ___ a blue cap.",
+      "options": [
+        {
+          "id": "a",
+          "text": "has"
+        },
+        {
+          "id": "b",
+          "text": "have"
+        },
+        {
+          "id": "c",
+          "text": "am"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "He 后用 has。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g04-0017",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.短语翻译",
+      "type": "single_choice",
+      "type_label": "短语翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "next to the window",
+      "options": [
+        {
+          "id": "a",
+          "text": "在窗户旁边"
+        },
+        {
+          "id": "b",
+          "text": "在门后"
+        },
+        {
+          "id": "c",
+          "text": "在桌下"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "next to 表示紧邻。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g04-0018",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.选词填空",
+      "type": "word_fill",
+      "type_label": "选词填空",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "There ___ three books.",
+      "options": [
+        {
+          "id": "a",
+          "text": "are"
+        },
+        {
+          "id": "b",
+          "text": "is"
+        },
+        {
+          "id": "c",
+          "text": "am"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "three books 是复数，用 are。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g04-0019",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.选词填空",
+      "type": "word_fill",
+      "type_label": "选词填空",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "What ___ she doing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "is"
+        },
+        {
+          "id": "b",
+          "text": "am"
+        },
+        {
+          "id": "c",
+          "text": "are"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "she 用 is。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g04-0020",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "challenge",
+      "curriculum": "unassigned",
+      "prompt": "I am going to the library.",
+      "options": [
+        {
+          "id": "a",
+          "text": "我正要去图书馆"
+        },
+        {
+          "id": "b",
+          "text": "我正在做饭"
+        },
+        {
+          "id": "c",
+          "text": "我昨天去公园"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "library 是图书馆。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g04-0021",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.选词填空",
+      "type": "text_entry",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "He ( ) a book.（他有一本书）",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "He has a book.",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "has"
+      ],
+      "hint_text": "He 后用 have 的第三人称单数。"
+    },
+    {
+      "id": "en-g04-0022",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.选词填空",
+      "type": "text_entry",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "Where ( ) you from?",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "Where are you from?",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "are"
+      ],
+      "hint_text": "you 搭配哪个 be 动词？"
+    },
+    {
+      "id": "en-g04-0023",
+      "subject": "en",
+      "grade": 4,
+      "knowledge_id": "en.g04.选词填空",
+      "type": "text_entry",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "There ( ) two cats.",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "There are two cats.",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "are"
+      ],
+      "hint_text": "two cats 是复数。"
     }
   ]
 }

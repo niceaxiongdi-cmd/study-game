@@ -35,6 +35,20 @@ try {
     Assert-Exit 'Editor import'
     & $godotExe --headless --path . --script res://tests/m1_logic.gd
     Assert-Exit 'M1 logic checks'
+    & $godotExe --headless --path . --script res://tests/m2_storage.gd
+    Assert-Exit 'M2 learning and save checks'
+    & $godotExe --headless --path . --script res://tests/m2_restart.gd -- write
+    Assert-Exit 'M2 exit and save'
+    & $godotExe --headless --path . --script res://tests/m2_restart.gd -- read
+    Assert-Exit 'M2 fresh process resume'
+    & $godotExe --headless --path . --script res://tests/m3_logic.gd
+    Assert-Exit 'M3 picture and grade settings checks'
+    & $godotExe --headless --path . --script res://tests/m3_entry.gd
+    Assert-Exit 'M3 typed answer checks'
+    & $godotExe --headless --path . --script res://tests/m4_visual.gd
+    Assert-Exit 'M4 art and access settings checks'
+    & $godotExe --headless --path . --script res://tests/m4_home.gd
+    Assert-Exit 'Saved homepage checks'
     & $godotExe --headless --path . --script res://tests/m0_smoke.gd
     Assert-Exit 'Six-grade smoke checks'
     if (-not $SkipLayout) {
@@ -44,7 +58,7 @@ try {
             Assert-Exit "Layout $size"
         }
     }
-    Write-Output 'Requested M0 checks passed.'
+    Write-Output 'Requested M0-M4 development checks passed.'
 } finally {
     $env:APPDATA = $oldAppData
     $env:LOCALAPPDATA = $oldLocalAppData

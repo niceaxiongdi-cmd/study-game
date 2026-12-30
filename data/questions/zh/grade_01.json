@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "bank_version": "0.4.0-draft",
+  "bank_version": "0.6.1-draft",
   "questions": [
     {
       "id": "zh-g01-0001",
@@ -211,6 +211,463 @@
       "image_key": null,
       "audio_key": null,
       "status": "draft"
+    },
+    {
+      "id": "zh-g01-0008",
+      "subject": "zh",
+      "grade": 1,
+      "knowledge_id": "zh.g01.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "苹果是___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "水果"
+        },
+        {
+          "id": "b",
+          "text": "动物"
+        },
+        {
+          "id": "c",
+          "text": "文具"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“水果”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g01-0009",
+      "subject": "zh",
+      "grade": 1,
+      "knowledge_id": "zh.g01.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "下雨时带___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "雨伞"
+        },
+        {
+          "id": "b",
+          "text": "铅笔"
+        },
+        {
+          "id": "c",
+          "text": "皮球"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“雨伞”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g01-0010",
+      "subject": "zh",
+      "grade": 1,
+      "knowledge_id": "zh.g01.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "小鸟在___飞。",
+      "options": [
+        {
+          "id": "a",
+          "text": "天上"
+        },
+        {
+          "id": "b",
+          "text": "水里"
+        },
+        {
+          "id": "c",
+          "text": "土里"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“天上”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g01-0011",
+      "subject": "zh",
+      "grade": 1,
+      "knowledge_id": "zh.g01.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "和老师见面说___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "你好"
+        },
+        {
+          "id": "b",
+          "text": "再见"
+        },
+        {
+          "id": "c",
+          "text": "晚安"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“你好”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g01-0012",
+      "subject": "zh",
+      "grade": 1,
+      "knowledge_id": "zh.g01.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "太阳从___升起。",
+      "options": [
+        {
+          "id": "a",
+          "text": "东方"
+        },
+        {
+          "id": "b",
+          "text": "西方"
+        },
+        {
+          "id": "c",
+          "text": "北方"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“东方”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g01-0013",
+      "subject": "zh",
+      "grade": 1,
+      "knowledge_id": "zh.g01.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "一___书。",
+      "options": [
+        {
+          "id": "a",
+          "text": "本"
+        },
+        {
+          "id": "b",
+          "text": "只"
+        },
+        {
+          "id": "c",
+          "text": "条"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“本”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g01-0014",
+      "subject": "zh",
+      "grade": 1,
+      "knowledge_id": "zh.g01.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "小鱼在___游。",
+      "options": [
+        {
+          "id": "a",
+          "text": "水里"
+        },
+        {
+          "id": "b",
+          "text": "树上"
+        },
+        {
+          "id": "c",
+          "text": "天上"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“水里”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g01-0015",
+      "subject": "zh",
+      "grade": 1,
+      "knowledge_id": "zh.g01.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "白天很亮，夜晚很___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "暗"
+        },
+        {
+          "id": "b",
+          "text": "热"
+        },
+        {
+          "id": "c",
+          "text": "甜"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“暗”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g01-0016",
+      "subject": "zh",
+      "grade": 1,
+      "knowledge_id": "zh.g01.看图识字",
+      "type": "image_choice",
+      "type_label": "看图识字",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "看图填字：一只___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "猫"
+        },
+        {
+          "id": "b",
+          "text": "狗"
+        },
+        {
+          "id": "c",
+          "text": "鸟"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "图中是小猫。",
+      "image_key": "cat",
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g01-0017",
+      "subject": "zh",
+      "grade": 1,
+      "knowledge_id": "zh.g01.看图识字",
+      "type": "image_choice",
+      "type_label": "看图识字",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "找出雨伞。",
+      "options": [
+        {
+          "id": "a",
+          "text": "雨伞",
+          "image_key": "umbrella"
+        },
+        {
+          "id": "b",
+          "text": "书",
+          "image_key": "book"
+        },
+        {
+          "id": "c",
+          "text": "球",
+          "image_key": "ball"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "雨伞能遮雨。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g01-0018",
+      "subject": "zh",
+      "grade": 1,
+      "knowledge_id": "zh.g01.量词",
+      "type": "image_choice",
+      "type_label": "量词",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "看图：一___花。",
+      "options": [
+        {
+          "id": "a",
+          "text": "朵"
+        },
+        {
+          "id": "b",
+          "text": "条"
+        },
+        {
+          "id": "c",
+          "text": "只"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "一朵花。",
+      "image_key": "flower",
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g01-0019",
+      "subject": "zh",
+      "grade": 1,
+      "knowledge_id": "zh.g01.量词",
+      "type": "word_fill",
+      "type_label": "量词",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "小鸟有两___翅膀。",
+      "options": [
+        {
+          "id": "a",
+          "text": "只"
+        },
+        {
+          "id": "b",
+          "text": "本"
+        },
+        {
+          "id": "c",
+          "text": "棵"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "两只翅膀。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g01-0020",
+      "subject": "zh",
+      "grade": 1,
+      "knowledge_id": "zh.g01.反义词",
+      "type": "word_fill",
+      "type_label": "反义词",
+      "difficulty": "challenge",
+      "curriculum": "unassigned",
+      "prompt": "‘开门’的‘开’相反是___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "关"
+        },
+        {
+          "id": "b",
+          "text": "走"
+        },
+        {
+          "id": "c",
+          "text": "坐"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "打开和关上是相反的。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g01-0021",
+      "subject": "zh",
+      "grade": 1,
+      "knowledge_id": "zh.g01.量词",
+      "type": "text_entry",
+      "type_label": "量词",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "一（ ）小猫。",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "一只小猫。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "只",
+        "隻"
+      ],
+      "hint_text": "小动物常用的量词。"
+    },
+    {
+      "id": "zh-g01-0022",
+      "subject": "zh",
+      "grade": 1,
+      "knowledge_id": "zh.g01.识字",
+      "type": "text_entry",
+      "type_label": "识字",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "三个“木”合起来是什么字？",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "三个木组成森。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "森"
+      ],
+      "hint_text": "树林很多。"
+    },
+    {
+      "id": "zh-g01-0023",
+      "subject": "zh",
+      "grade": 1,
+      "knowledge_id": "zh.g01.反义词",
+      "type": "text_entry",
+      "type_label": "反义词",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“大”的反义词是（ ）。",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "大和小意思相反。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "小"
+      ],
+      "hint_text": "想一想大小。"
     }
   ]
 }

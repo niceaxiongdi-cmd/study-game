@@ -51,7 +51,7 @@ def main():
             combinations += 1
 
     manager = (ROOT / "scripts/core/run_manager.gd").read_text(encoding="utf-8")
-    assert 'repository.query(subject, profile.effective_grade(subject))' in manager
+    assert 'repository.query(subject, profile.grade)' in manager
     assert total == 126
     print(f"PASS static: {total} questions, 6 grades, 3 subjects, {combinations} room arrangements")
     print("Godot parser, UI, combat execution and timing are NOT tested by this script.")

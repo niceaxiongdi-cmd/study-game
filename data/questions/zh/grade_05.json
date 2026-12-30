@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "bank_version": "0.4.0-draft",
+  "bank_version": "0.6.1-draft",
   "questions": [
     {
       "id": "zh-g05-0001",
@@ -211,6 +211,460 @@
       "image_key": null,
       "audio_key": null,
       "status": "draft"
+    },
+    {
+      "id": "zh-g05-0008",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘居安思危’提醒人们___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "安稳时考虑风险"
+        },
+        {
+          "id": "b",
+          "text": "只顾享乐"
+        },
+        {
+          "id": "c",
+          "text": "马上放弃"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“安稳时考虑风险”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g05-0009",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘循序渐进’指___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "按步骤逐步前进"
+        },
+        {
+          "id": "b",
+          "text": "一步登天"
+        },
+        {
+          "id": "c",
+          "text": "毫无顺序"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“按步骤逐步前进”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g05-0010",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘即使下雨，___要按时到。’",
+      "options": [
+        {
+          "id": "a",
+          "text": "也"
+        },
+        {
+          "id": "b",
+          "text": "就"
+        },
+        {
+          "id": "c",
+          "text": "才"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“也”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g05-0011",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘推测’的近义词是___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "猜测"
+        },
+        {
+          "id": "b",
+          "text": "证实"
+        },
+        {
+          "id": "c",
+          "text": "拒绝"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“猜测”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g05-0012",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘舍近求远’的反义表达是___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "就近取用"
+        },
+        {
+          "id": "b",
+          "text": "远走高飞"
+        },
+        {
+          "id": "c",
+          "text": "避重就轻"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“就近取用”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g05-0013",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘春风像母亲的手’运用___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "比喻"
+        },
+        {
+          "id": "b",
+          "text": "排比"
+        },
+        {
+          "id": "c",
+          "text": "反问"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“比喻”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g05-0014",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘无论晴天还是雨天，他___坚持。’",
+      "options": [
+        {
+          "id": "a",
+          "text": "都"
+        },
+        {
+          "id": "b",
+          "text": "才"
+        },
+        {
+          "id": "c",
+          "text": "就"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“都”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g05-0015",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘一丝不苟’形容___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "做事认真"
+        },
+        {
+          "id": "b",
+          "text": "说话很快"
+        },
+        {
+          "id": "c",
+          "text": "走路很远"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“做事认真”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g05-0016",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.近反义词",
+      "type": "word_fill",
+      "type_label": "近反义词",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘赞叹’与___意思接近。",
+      "options": [
+        {
+          "id": "a",
+          "text": "称赞"
+        },
+        {
+          "id": "b",
+          "text": "指责"
+        },
+        {
+          "id": "c",
+          "text": "否认"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "赞叹是表示赞美。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g05-0017",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.选词填空",
+      "type": "word_fill",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "我们___听取别人的建议。",
+      "options": [
+        {
+          "id": "a",
+          "text": "虚心"
+        },
+        {
+          "id": "b",
+          "text": "随便"
+        },
+        {
+          "id": "c",
+          "text": "慌张"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "虚心表示不自满。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g05-0018",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.关联词",
+      "type": "word_fill",
+      "type_label": "关联词",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "‘他虽年纪小，___很有责任心。’",
+      "options": [
+        {
+          "id": "a",
+          "text": "却"
+        },
+        {
+          "id": "b",
+          "text": "因为"
+        },
+        {
+          "id": "c",
+          "text": "所以"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "虽和却表示转折。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g05-0019",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.修辞",
+      "type": "word_fill",
+      "type_label": "修辞",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "‘树木向我们招手’运用___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "拟人"
+        },
+        {
+          "id": "b",
+          "text": "反问"
+        },
+        {
+          "id": "c",
+          "text": "排比"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "给树木人的动作。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g05-0020",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.句意",
+      "type": "word_fill",
+      "type_label": "句意",
+      "difficulty": "challenge",
+      "curriculum": "unassigned",
+      "prompt": "‘不积跬步，无以至千里’强调___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "积少成多"
+        },
+        {
+          "id": "b",
+          "text": "立即成功"
+        },
+        {
+          "id": "c",
+          "text": "不必练习"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "小步积累才能走远。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g05-0021",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.成语",
+      "type": "text_entry",
+      "type_label": "成语",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘滴水穿石’强调什么？填成语：坚持（ ）。",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "坚持不懈表示不放弃。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "不懈"
+      ],
+      "hint_text": "坚持到底，不松懈。"
+    },
+    {
+      "id": "zh-g05-0022",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.关联词",
+      "type": "text_entry",
+      "type_label": "关联词",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "只有努力，（）能进步。",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "只有……才……表示必要条件。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "才"
+      ],
+      "hint_text": "‘只有’和哪个词搭配？"
+    },
+    {
+      "id": "zh-g05-0023",
+      "subject": "zh",
+      "grade": 5,
+      "knowledge_id": "zh.g05.关联词",
+      "type": "text_entry",
+      "type_label": "关联词",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘无论遇到什么困难，（）不放弃。’",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "都或也可以表达不因条件而改变。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "都",
+        "也"
+      ],
+      "hint_text": "无论……都……。"
     }
   ]
 }

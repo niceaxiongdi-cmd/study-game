@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "bank_version": "0.4.0-draft",
+  "bank_version": "0.6.1-draft",
   "questions": [
     {
       "id": "en-g06-0001",
@@ -211,6 +211,461 @@
       "image_key": null,
       "audio_key": null,
       "status": "draft"
+    },
+    {
+      "id": "en-g06-0008",
+      "subject": "en",
+      "grade": 6,
+      "knowledge_id": "en.g06.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "I have finished my homework. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "我已经完成了作业"
+        },
+        {
+          "id": "b",
+          "text": "我还没做作业"
+        },
+        {
+          "id": "c",
+          "text": "我明天做作业"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：我已经完成了作业。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g06-0009",
+      "subject": "en",
+      "grade": 6,
+      "knowledge_id": "en.g06.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "If it rains, we will stay home. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "如果下雨，我们就待在家"
+        },
+        {
+          "id": "b",
+          "text": "如果晴天，我们就出门"
+        },
+        {
+          "id": "c",
+          "text": "下雨时我们在学校"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：如果下雨，我们就待在家。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g06-0010",
+      "subject": "en",
+      "grade": 6,
+      "knowledge_id": "en.g06.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "She usually walks to school. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "她通常步行上学"
+        },
+        {
+          "id": "b",
+          "text": "她总是坐车上学"
+        },
+        {
+          "id": "c",
+          "text": "她今天不上学"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：她通常步行上学。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g06-0011",
+      "subject": "en",
+      "grade": 6,
+      "knowledge_id": "en.g06.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "Could you help me? 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "你能帮我吗"
+        },
+        {
+          "id": "b",
+          "text": "你能看见我吗"
+        },
+        {
+          "id": "c",
+          "text": "你能找到书吗"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：你能帮我吗。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g06-0012",
+      "subject": "en",
+      "grade": 6,
+      "knowledge_id": "en.g06.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "The train arrived late. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "火车晚到了"
+        },
+        {
+          "id": "b",
+          "text": "火车提前到了"
+        },
+        {
+          "id": "c",
+          "text": "火车取消了"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：火车晚到了。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g06-0013",
+      "subject": "en",
+      "grade": 6,
+      "knowledge_id": "en.g06.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "We should save water. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "我们应该节约用水"
+        },
+        {
+          "id": "b",
+          "text": "我们应该浪费水"
+        },
+        {
+          "id": "c",
+          "text": "我们正在喝水"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：我们应该节约用水。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g06-0014",
+      "subject": "en",
+      "grade": 6,
+      "knowledge_id": "en.g06.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "I am looking for my keys. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "我正在找钥匙"
+        },
+        {
+          "id": "b",
+          "text": "我正在买鞋"
+        },
+        {
+          "id": "c",
+          "text": "我已经找到钥匙"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：我正在找钥匙。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g06-0015",
+      "subject": "en",
+      "grade": 6,
+      "knowledge_id": "en.g06.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "This story is more interesting. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "这个故事更有趣"
+        },
+        {
+          "id": "b",
+          "text": "这个故事更长"
+        },
+        {
+          "id": "c",
+          "text": "这个故事更难"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：这个故事更有趣。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g06-0016",
+      "subject": "en",
+      "grade": 6,
+      "knowledge_id": "en.g06.选词填空",
+      "type": "word_fill",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "She ___ to school every day.",
+      "options": [
+        {
+          "id": "a",
+          "text": "goes"
+        },
+        {
+          "id": "b",
+          "text": "go"
+        },
+        {
+          "id": "c",
+          "text": "going"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "一般现在时中 she 后用 goes。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g06-0017",
+      "subject": "en",
+      "grade": 6,
+      "knowledge_id": "en.g06.短语翻译",
+      "type": "single_choice",
+      "type_label": "短语翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "at the end of the day",
+      "options": [
+        {
+          "id": "a",
+          "text": "在一天结束时"
+        },
+        {
+          "id": "b",
+          "text": "在一天开始时"
+        },
+        {
+          "id": "c",
+          "text": "在中午"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "at the end of 表示在……结束时。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g06-0018",
+      "subject": "en",
+      "grade": 6,
+      "knowledge_id": "en.g06.选词填空",
+      "type": "word_fill",
+      "type_label": "选词填空",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "I ___ my homework last night.",
+      "options": [
+        {
+          "id": "a",
+          "text": "finished"
+        },
+        {
+          "id": "b",
+          "text": "finish"
+        },
+        {
+          "id": "c",
+          "text": "finishes"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "last night 表示过去。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g06-0019",
+      "subject": "en",
+      "grade": 6,
+      "knowledge_id": "en.g06.选词填空",
+      "type": "word_fill",
+      "type_label": "选词填空",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "We will go if it ___ sunny.",
+      "options": [
+        {
+          "id": "a",
+          "text": "is"
+        },
+        {
+          "id": "b",
+          "text": "are"
+        },
+        {
+          "id": "c",
+          "text": "be"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "if 条件从句用一般现在时。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g06-0020",
+      "subject": "en",
+      "grade": 6,
+      "knowledge_id": "en.g06.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "challenge",
+      "curriculum": "unassigned",
+      "prompt": "Although it was cold, we went outside.",
+      "options": [
+        {
+          "id": "a",
+          "text": "虽然天气冷，我们还是出去了"
+        },
+        {
+          "id": "b",
+          "text": "天气热，所以我们出去了"
+        },
+        {
+          "id": "c",
+          "text": "我们一直待在家"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "although 表示虽然，引导让步。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g06-0021",
+      "subject": "en",
+      "grade": 6,
+      "knowledge_id": "en.g06.选词填空",
+      "type": "text_entry",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "She ( ) to school every day.（每天上学）",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "She goes to school every day.",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "goes"
+      ],
+      "hint_text": "go 的第三人称单数。"
+    },
+    {
+      "id": "en-g06-0022",
+      "subject": "en",
+      "grade": 6,
+      "knowledge_id": "en.g06.选词填空",
+      "type": "text_entry",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "I have ( ) my homework.（已完成作业）",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "I have finished my homework.",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "finished",
+        "done",
+        "completed"
+      ],
+      "hint_text": "have 后用动词的过去分词。"
+    },
+    {
+      "id": "en-g06-0023",
+      "subject": "en",
+      "grade": 6,
+      "knowledge_id": "en.g06.选词填空",
+      "type": "text_entry",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "We will stay home if it ( ).（填 rain 的正确形式）",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "We will stay home if it rains.",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "rains"
+      ],
+      "hint_text": "if 从句用一般现在时。"
     }
   ]
 }

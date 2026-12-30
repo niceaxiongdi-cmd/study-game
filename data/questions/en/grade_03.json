@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "bank_version": "0.4.0-draft",
+  "bank_version": "0.6.1-draft",
   "questions": [
     {
       "id": "en-g03-0001",
@@ -211,6 +211,459 @@
       "image_key": null,
       "audio_key": null,
       "status": "draft"
+    },
+    {
+      "id": "en-g03-0008",
+      "subject": "en",
+      "grade": 3,
+      "knowledge_id": "en.g03.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "Good morning. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "早上好"
+        },
+        {
+          "id": "b",
+          "text": "晚安"
+        },
+        {
+          "id": "c",
+          "text": "谢谢"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：早上好。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g03-0009",
+      "subject": "en",
+      "grade": 3,
+      "knowledge_id": "en.g03.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "I have a pen. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "我有一支笔"
+        },
+        {
+          "id": "b",
+          "text": "我有一本书"
+        },
+        {
+          "id": "c",
+          "text": "我喜欢苹果"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：我有一支笔。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g03-0010",
+      "subject": "en",
+      "grade": 3,
+      "knowledge_id": "en.g03.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "Open the door. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "打开门"
+        },
+        {
+          "id": "b",
+          "text": "关上窗"
+        },
+        {
+          "id": "c",
+          "text": "坐下"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：打开门。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g03-0011",
+      "subject": "en",
+      "grade": 3,
+      "knowledge_id": "en.g03.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "How are you? 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "你好吗"
+        },
+        {
+          "id": "b",
+          "text": "你叫什么"
+        },
+        {
+          "id": "c",
+          "text": "你几岁"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：你好吗。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g03-0012",
+      "subject": "en",
+      "grade": 3,
+      "knowledge_id": "en.g03.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "It is red. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "它是红色的"
+        },
+        {
+          "id": "b",
+          "text": "它很大"
+        },
+        {
+          "id": "c",
+          "text": "它是绿色的"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：它是红色的。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g03-0013",
+      "subject": "en",
+      "grade": 3,
+      "knowledge_id": "en.g03.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "This is my bag. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "这是我的包"
+        },
+        {
+          "id": "b",
+          "text": "那是你的书"
+        },
+        {
+          "id": "c",
+          "text": "这是我的鞋"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：这是我的包。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g03-0014",
+      "subject": "en",
+      "grade": 3,
+      "knowledge_id": "en.g03.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "I like cats. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "我喜欢猫"
+        },
+        {
+          "id": "b",
+          "text": "我喜欢狗"
+        },
+        {
+          "id": "c",
+          "text": "我有猫"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：我喜欢猫。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g03-0015",
+      "subject": "en",
+      "grade": 3,
+      "knowledge_id": "en.g03.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "Thank you. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "谢谢你"
+        },
+        {
+          "id": "b",
+          "text": "对不起"
+        },
+        {
+          "id": "c",
+          "text": "再见"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：谢谢你。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g03-0016",
+      "subject": "en",
+      "grade": 3,
+      "knowledge_id": "en.g03.选词填空",
+      "type": "word_fill",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "I ___ a dog.",
+      "options": [
+        {
+          "id": "a",
+          "text": "have"
+        },
+        {
+          "id": "b",
+          "text": "has"
+        },
+        {
+          "id": "c",
+          "text": "am"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "I 后用 have。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g03-0017",
+      "subject": "en",
+      "grade": 3,
+      "knowledge_id": "en.g03.短语翻译",
+      "type": "single_choice",
+      "type_label": "短语翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "a green tree",
+      "options": [
+        {
+          "id": "a",
+          "text": "一棵绿树"
+        },
+        {
+          "id": "b",
+          "text": "一朵红花"
+        },
+        {
+          "id": "c",
+          "text": "一只鸟"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "green 是绿色，tree 是树。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g03-0018",
+      "subject": "en",
+      "grade": 3,
+      "knowledge_id": "en.g03.选词填空",
+      "type": "word_fill",
+      "type_label": "选词填空",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "She ___ my friend.",
+      "options": [
+        {
+          "id": "a",
+          "text": "is"
+        },
+        {
+          "id": "b",
+          "text": "am"
+        },
+        {
+          "id": "c",
+          "text": "are"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "She 后用 is。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g03-0019",
+      "subject": "en",
+      "grade": 3,
+      "knowledge_id": "en.g03.选词填空",
+      "type": "word_fill",
+      "type_label": "选词填空",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "We ___ students.",
+      "options": [
+        {
+          "id": "a",
+          "text": "are"
+        },
+        {
+          "id": "b",
+          "text": "is"
+        },
+        {
+          "id": "c",
+          "text": "am"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "We 后用 are。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g03-0020",
+      "subject": "en",
+      "grade": 3,
+      "knowledge_id": "en.g03.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "challenge",
+      "curriculum": "unassigned",
+      "prompt": "Can you jump?",
+      "options": [
+        {
+          "id": "a",
+          "text": "你会跳吗？"
+        },
+        {
+          "id": "b",
+          "text": "你会游泳吗？"
+        },
+        {
+          "id": "c",
+          "text": "你在哪里？"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "jump 表示跳。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g03-0021",
+      "subject": "en",
+      "grade": 3,
+      "knowledge_id": "en.g03.选词填空",
+      "type": "text_entry",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "I ( ) a student.",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "I am a student.",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "am"
+      ],
+      "hint_text": "I 后用哪个 be 动词？"
+    },
+    {
+      "id": "en-g03-0022",
+      "subject": "en",
+      "grade": 3,
+      "knowledge_id": "en.g03.短语翻译",
+      "type": "text_entry",
+      "type_label": "短语翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘早上好’的英文？",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "Good morning 是早上好。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "good morning"
+      ],
+      "hint_text": "Good 开头。"
+    },
+    {
+      "id": "en-g03-0023",
+      "subject": "en",
+      "grade": 3,
+      "knowledge_id": "en.g03.选词填空",
+      "type": "text_entry",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "She ( ) my friend.",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "She is my friend.",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "is"
+      ],
+      "hint_text": "she 是第三人称单数。"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "bank_version": "0.4.0-draft",
+  "bank_version": "0.6.1-draft",
   "questions": [
     {
       "id": "zh-g04-0001",
@@ -211,6 +211,463 @@
       "image_key": null,
       "audio_key": null,
       "status": "draft"
+    },
+    {
+      "id": "zh-g04-0008",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘慌张’的反义词是___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "镇定"
+        },
+        {
+          "id": "b",
+          "text": "紧急"
+        },
+        {
+          "id": "c",
+          "text": "焦急"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“镇定”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g04-0009",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘珍惜’与___意思相近。",
+      "options": [
+        {
+          "id": "a",
+          "text": "爱惜"
+        },
+        {
+          "id": "b",
+          "text": "浪费"
+        },
+        {
+          "id": "c",
+          "text": "责怪"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“爱惜”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g04-0010",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘目不转睛’形容___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "专心注视"
+        },
+        {
+          "id": "b",
+          "text": "走得很快"
+        },
+        {
+          "id": "c",
+          "text": "声音很大"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“专心注视”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g04-0011",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "他不但会画画，___会唱歌。",
+      "options": [
+        {
+          "id": "a",
+          "text": "而且"
+        },
+        {
+          "id": "b",
+          "text": "所以"
+        },
+        {
+          "id": "c",
+          "text": "但是"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“而且”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g04-0012",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘微风拂面’写的是___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "微风吹过脸"
+        },
+        {
+          "id": "b",
+          "text": "大雨落下"
+        },
+        {
+          "id": "c",
+          "text": "烈日照射"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“微风吹过脸”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g04-0013",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘井井有条’形容___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "有条理"
+        },
+        {
+          "id": "b",
+          "text": "很吵闹"
+        },
+        {
+          "id": "c",
+          "text": "很危险"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“有条理”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g04-0014",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘辽阔’通常形容___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "空间广大"
+        },
+        {
+          "id": "b",
+          "text": "味道很甜"
+        },
+        {
+          "id": "c",
+          "text": "声音尖锐"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“空间广大”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g04-0015",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘虽然累，___仍坚持。’",
+      "options": [
+        {
+          "id": "a",
+          "text": "但是"
+        },
+        {
+          "id": "b",
+          "text": "因为"
+        },
+        {
+          "id": "c",
+          "text": "所以"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“但是”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g04-0016",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.近反义词",
+      "type": "word_fill",
+      "type_label": "近反义词",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘宽阔’的近义词是___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "宽广"
+        },
+        {
+          "id": "b",
+          "text": "狭窄"
+        },
+        {
+          "id": "c",
+          "text": "沉静"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "宽阔和宽广都表示范围大。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g04-0017",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.选词填空",
+      "type": "word_fill",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "我们应该___时间。",
+      "options": [
+        {
+          "id": "a",
+          "text": "珍惜"
+        },
+        {
+          "id": "b",
+          "text": "丢弃"
+        },
+        {
+          "id": "c",
+          "text": "损坏"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "珍惜时间指充分利用时间。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g04-0018",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.关联词",
+      "type": "word_fill",
+      "type_label": "关联词",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "如果明天下雨，___改在室内活动。",
+      "options": [
+        {
+          "id": "a",
+          "text": "就"
+        },
+        {
+          "id": "b",
+          "text": "但是"
+        },
+        {
+          "id": "c",
+          "text": "而且"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "如果和就表示假设关系。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g04-0019",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.修辞",
+      "type": "word_fill",
+      "type_label": "修辞",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "‘梧桐叶像小手掌’运用___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "比喻"
+        },
+        {
+          "id": "b",
+          "text": "夸张"
+        },
+        {
+          "id": "c",
+          "text": "反问"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "把叶子比作手掌。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g04-0020",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.成语",
+      "type": "word_fill",
+      "type_label": "成语",
+      "difficulty": "challenge",
+      "curriculum": "unassigned",
+      "prompt": "‘水滴石穿’强调___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "长期坚持"
+        },
+        {
+          "id": "b",
+          "text": "一时冲动"
+        },
+        {
+          "id": "c",
+          "text": "随意放弃"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "持续努力能产生变化。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g04-0021",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.关联词",
+      "type": "text_entry",
+      "type_label": "关联词",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "虽然下雨，（ ）我们仍然出发。",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "虽然和但是表示转折。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "但是",
+        "可是",
+        "然而",
+        "却"
+      ],
+      "hint_text": "表示转折。"
+    },
+    {
+      "id": "zh-g04-0022",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.近义词",
+      "type": "text_entry",
+      "type_label": "近义词",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "一望无（ ）。",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "一望无际形容范围大。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "际",
+        "際"
+      ],
+      "hint_text": "表示看不到边。"
+    },
+    {
+      "id": "zh-g04-0023",
+      "subject": "zh",
+      "grade": 4,
+      "knowledge_id": "zh.g04.修辞",
+      "type": "text_entry",
+      "type_label": "修辞",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘树叶像小手掌’使用哪种修辞？",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "树叶被比作手掌。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "比喻"
+      ],
+      "hint_text": "把一种事物说成另一种相似事物。"
     }
   ]
 }

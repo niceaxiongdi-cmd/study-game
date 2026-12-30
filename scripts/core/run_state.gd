@@ -2,6 +2,7 @@ extends RefCounted
 
 const ALLOWED = {
 	"grade_menu": ["room_enter", "error"],
+	"subject_menu": ["room_enter", "error", "grade_menu"],
 	"room_enter": ["quiz", "error"],
 	"quiz": ["feedback_correct", "feedback_wrong", "error"],
 	"feedback_wrong": ["quiz"],
@@ -40,7 +41,7 @@ func reset_progress() -> void:
 
 # In-memory transition support; actual checkpoint persistence is M2.
 func suspend() -> bool:
-	if not phase in ["quiz", "feedback_correct", "feedback_wrong", "reward", "review"]:
+	if not phase in ["quiz", "feedback_correct", "feedback_wrong", "reward"]:
 		return false
 	suspended_phase = phase
 	phase = "paused"

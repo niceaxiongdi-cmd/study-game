@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "bank_version": "0.4.0-draft",
+  "bank_version": "0.6.1-draft",
   "questions": [
     {
       "id": "en-g01-0001",
@@ -211,6 +211,465 @@
       "image_key": null,
       "audio_key": null,
       "status": "draft"
+    },
+    {
+      "id": "en-g01-0008",
+      "subject": "en",
+      "grade": 1,
+      "knowledge_id": "en.g01.单词认读",
+      "type": "single_choice",
+      "type_label": "单词认读",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "bird 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "鸟"
+        },
+        {
+          "id": "b",
+          "text": "狗"
+        },
+        {
+          "id": "c",
+          "text": "猫"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：鸟。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g01-0009",
+      "subject": "en",
+      "grade": 1,
+      "knowledge_id": "en.g01.单词认读",
+      "type": "single_choice",
+      "type_label": "单词认读",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "milk 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "牛奶"
+        },
+        {
+          "id": "b",
+          "text": "水"
+        },
+        {
+          "id": "c",
+          "text": "果汁"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：牛奶。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g01-0010",
+      "subject": "en",
+      "grade": 1,
+      "knowledge_id": "en.g01.单词认读",
+      "type": "single_choice",
+      "type_label": "单词认读",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "pencil 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "铅笔"
+        },
+        {
+          "id": "b",
+          "text": "书"
+        },
+        {
+          "id": "c",
+          "text": "桌子"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：铅笔。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g01-0011",
+      "subject": "en",
+      "grade": 1,
+      "knowledge_id": "en.g01.单词认读",
+      "type": "single_choice",
+      "type_label": "单词认读",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "tree 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "树"
+        },
+        {
+          "id": "b",
+          "text": "花"
+        },
+        {
+          "id": "c",
+          "text": "草"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：树。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g01-0012",
+      "subject": "en",
+      "grade": 1,
+      "knowledge_id": "en.g01.单词认读",
+      "type": "single_choice",
+      "type_label": "单词认读",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "green 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "绿色"
+        },
+        {
+          "id": "b",
+          "text": "红色"
+        },
+        {
+          "id": "c",
+          "text": "蓝色"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：绿色。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g01-0013",
+      "subject": "en",
+      "grade": 1,
+      "knowledge_id": "en.g01.单词认读",
+      "type": "single_choice",
+      "type_label": "单词认读",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "three 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "三"
+        },
+        {
+          "id": "b",
+          "text": "五"
+        },
+        {
+          "id": "c",
+          "text": "一"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：三。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g01-0014",
+      "subject": "en",
+      "grade": 1,
+      "knowledge_id": "en.g01.单词认读",
+      "type": "single_choice",
+      "type_label": "单词认读",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "fish 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "鱼"
+        },
+        {
+          "id": "b",
+          "text": "猫"
+        },
+        {
+          "id": "c",
+          "text": "牛"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：鱼。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g01-0015",
+      "subject": "en",
+      "grade": 1,
+      "knowledge_id": "en.g01.单词认读",
+      "type": "single_choice",
+      "type_label": "单词认读",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "sun 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "太阳"
+        },
+        {
+          "id": "b",
+          "text": "月亮"
+        },
+        {
+          "id": "c",
+          "text": "星星"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：太阳。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g01-0016",
+      "subject": "en",
+      "grade": 1,
+      "knowledge_id": "en.g01.单词匹配",
+      "type": "image_choice",
+      "type_label": "单词匹配",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "找一找：apple",
+      "options": [
+        {
+          "id": "a",
+          "text": "苹果",
+          "image_key": "apple"
+        },
+        {
+          "id": "b",
+          "text": "香蕉",
+          "image_key": "banana"
+        },
+        {
+          "id": "c",
+          "text": "鱼",
+          "image_key": "fish"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "apple 是苹果。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g01-0017",
+      "subject": "en",
+      "grade": 1,
+      "knowledge_id": "en.g01.单词匹配",
+      "type": "image_choice",
+      "type_label": "单词匹配",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "看图，选单词。",
+      "options": [
+        {
+          "id": "a",
+          "text": "banana"
+        },
+        {
+          "id": "b",
+          "text": "cat"
+        },
+        {
+          "id": "c",
+          "text": "dog"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "banana 是香蕉。",
+      "image_key": "banana",
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g01-0018",
+      "subject": "en",
+      "grade": 1,
+      "knowledge_id": "en.g01.单词匹配",
+      "type": "image_choice",
+      "type_label": "单词匹配",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "找一找：bird",
+      "options": [
+        {
+          "id": "a",
+          "text": "鸟",
+          "image_key": "bird"
+        },
+        {
+          "id": "b",
+          "text": "猫",
+          "image_key": "cat"
+        },
+        {
+          "id": "c",
+          "text": "鱼",
+          "image_key": "fish"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "bird 是鸟。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g01-0019",
+      "subject": "en",
+      "grade": 1,
+      "knowledge_id": "en.g01.单词认读",
+      "type": "single_choice",
+      "type_label": "单词认读",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "ball 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "球"
+        },
+        {
+          "id": "b",
+          "text": "书"
+        },
+        {
+          "id": "c",
+          "text": "杯子"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "ball 是球。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g01-0020",
+      "subject": "en",
+      "grade": 1,
+      "knowledge_id": "en.g01.单词匹配",
+      "type": "single_choice",
+      "type_label": "单词匹配",
+      "difficulty": "challenge",
+      "curriculum": "unassigned",
+      "prompt": "“杯子”的英文？",
+      "options": [
+        {
+          "id": "a",
+          "text": "cup"
+        },
+        {
+          "id": "b",
+          "text": "dog"
+        },
+        {
+          "id": "c",
+          "text": "sun"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "cup 是杯子。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g01-0021",
+      "subject": "en",
+      "grade": 1,
+      "knowledge_id": "en.g01.单词匹配",
+      "type": "text_entry",
+      "type_label": "单词匹配",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "苹果的英文叫什么？",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "apple 是苹果。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "apple"
+      ],
+      "hint_text": "第1个字母是 a。"
+    },
+    {
+      "id": "en-g01-0022",
+      "subject": "en",
+      "grade": 1,
+      "knowledge_id": "en.g01.单词匹配",
+      "type": "text_entry",
+      "type_label": "单词匹配",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "猫的英文是什么？",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "cat 是猫。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "cat"
+      ],
+      "hint_text": "第1个字母是 c。"
+    },
+    {
+      "id": "en-g01-0023",
+      "subject": "en",
+      "grade": 1,
+      "knowledge_id": "en.g01.颜色单词",
+      "type": "text_entry",
+      "type_label": "颜色单词",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "红色的英文是什么？",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "red 是红色。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "red"
+      ],
+      "hint_text": "第1个字母是 r。"
     }
   ]
 }

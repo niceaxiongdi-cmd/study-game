@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "bank_version": "0.4.0-draft",
+  "bank_version": "0.6.1-draft",
   "questions": [
     {
       "id": "en-g05-0001",
@@ -211,6 +211,459 @@
       "image_key": null,
       "audio_key": null,
       "status": "draft"
+    },
+    {
+      "id": "en-g05-0008",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "I went to school yesterday. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "我昨天去学校了"
+        },
+        {
+          "id": "b",
+          "text": "我明天去学校"
+        },
+        {
+          "id": "c",
+          "text": "我现在在家"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：我昨天去学校了。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g05-0009",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "What would you like? 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "你想要什么"
+        },
+        {
+          "id": "b",
+          "text": "你在哪里"
+        },
+        {
+          "id": "c",
+          "text": "你几岁"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：你想要什么。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g05-0010",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "She is reading a book. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "她正在读书"
+        },
+        {
+          "id": "b",
+          "text": "她正在写字"
+        },
+        {
+          "id": "c",
+          "text": "她昨天买书"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：她正在读书。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g05-0011",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "We will visit the park. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "我们将去公园"
+        },
+        {
+          "id": "b",
+          "text": "我们昨天去了公园"
+        },
+        {
+          "id": "c",
+          "text": "我们在学校"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：我们将去公园。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g05-0012",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "I get up at seven. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "我七点起床"
+        },
+        {
+          "id": "b",
+          "text": "我七点睡觉"
+        },
+        {
+          "id": "c",
+          "text": "我八点起床"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：我七点起床。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g05-0013",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "The box is under the table. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "盒子在桌子下面"
+        },
+        {
+          "id": "b",
+          "text": "盒子在桌子上"
+        },
+        {
+          "id": "c",
+          "text": "盒子在床上"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：盒子在桌子下面。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g05-0014",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "He is taller than me. 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "他比我高"
+        },
+        {
+          "id": "b",
+          "text": "他比我矮"
+        },
+        {
+          "id": "c",
+          "text": "他和我一样高"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：他比我高。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g05-0015",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "May I come in? 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "我可以进来吗"
+        },
+        {
+          "id": "b",
+          "text": "我可以出去吗"
+        },
+        {
+          "id": "c",
+          "text": "你可以坐下吗"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：我可以进来吗。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g05-0016",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.选词填空",
+      "type": "word_fill",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "He ___ TV yesterday.",
+      "options": [
+        {
+          "id": "a",
+          "text": "watched"
+        },
+        {
+          "id": "b",
+          "text": "watches"
+        },
+        {
+          "id": "c",
+          "text": "watch"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "yesterday 表示过去，用 watched。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g05-0017",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.短语翻译",
+      "type": "single_choice",
+      "type_label": "短语翻译",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "a bottle of water",
+      "options": [
+        {
+          "id": "a",
+          "text": "一瓶水"
+        },
+        {
+          "id": "b",
+          "text": "一杯茶"
+        },
+        {
+          "id": "c",
+          "text": "一袋米"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "a bottle of 表示一瓶。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g05-0018",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.选词填空",
+      "type": "word_fill",
+      "type_label": "选词填空",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "My bag is ___ than yours.",
+      "options": [
+        {
+          "id": "a",
+          "text": "heavier"
+        },
+        {
+          "id": "b",
+          "text": "heavy"
+        },
+        {
+          "id": "c",
+          "text": "heaviest"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "than 提示比较级。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g05-0019",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.选词填空",
+      "type": "word_fill",
+      "type_label": "选词填空",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "They ___ playing now.",
+      "options": [
+        {
+          "id": "a",
+          "text": "are"
+        },
+        {
+          "id": "b",
+          "text": "is"
+        },
+        {
+          "id": "c",
+          "text": "am"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "They 后用 are。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g05-0020",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.句子翻译",
+      "type": "single_choice",
+      "type_label": "句子翻译",
+      "difficulty": "challenge",
+      "curriculum": "unassigned",
+      "prompt": "We must wait for the bus.",
+      "options": [
+        {
+          "id": "a",
+          "text": "我们必须等公交车"
+        },
+        {
+          "id": "b",
+          "text": "我们必须步行"
+        },
+        {
+          "id": "c",
+          "text": "我们可以睡觉"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "must 表示必须，wait for 表示等待。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g05-0021",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.选词填空",
+      "type": "text_entry",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "I ( ) to school yesterday.（填 go 的正确形式）",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "I went to school yesterday.",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "went"
+      ],
+      "hint_text": "go 的过去式。"
+    },
+    {
+      "id": "en-g05-0022",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.选词填空",
+      "type": "text_entry",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "He is ( ) than me.（比我高）",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "He is taller than me.",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "taller"
+      ],
+      "hint_text": "tall 的比较级。"
+    },
+    {
+      "id": "en-g05-0023",
+      "subject": "en",
+      "grade": 5,
+      "knowledge_id": "en.g05.选词填空",
+      "type": "text_entry",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "We ( ) playing now.",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "We are playing now.",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "are"
+      ],
+      "hint_text": "We 后用 are。"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "bank_version": "0.4.0-draft",
+  "bank_version": "0.6.1-draft",
   "questions": [
     {
       "id": "en-g02-0001",
@@ -211,6 +211,468 @@
       "image_key": null,
       "audio_key": null,
       "status": "draft"
+    },
+    {
+      "id": "en-g02-0008",
+      "subject": "en",
+      "grade": 2,
+      "knowledge_id": "en.g02.单词认读",
+      "type": "single_choice",
+      "type_label": "单词认读",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "chair 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "椅子"
+        },
+        {
+          "id": "b",
+          "text": "桌子"
+        },
+        {
+          "id": "c",
+          "text": "床"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：椅子。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g02-0009",
+      "subject": "en",
+      "grade": 2,
+      "knowledge_id": "en.g02.单词认读",
+      "type": "single_choice",
+      "type_label": "单词认读",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "rabbit 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "兔子"
+        },
+        {
+          "id": "b",
+          "text": "熊"
+        },
+        {
+          "id": "c",
+          "text": "鱼"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：兔子。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g02-0010",
+      "subject": "en",
+      "grade": 2,
+      "knowledge_id": "en.g02.单词认读",
+      "type": "single_choice",
+      "type_label": "单词认读",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "orange 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "橙子"
+        },
+        {
+          "id": "b",
+          "text": "香蕉"
+        },
+        {
+          "id": "c",
+          "text": "梨"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：橙子。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g02-0011",
+      "subject": "en",
+      "grade": 2,
+      "knowledge_id": "en.g02.单词认读",
+      "type": "single_choice",
+      "type_label": "单词认读",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "yellow 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "黄色"
+        },
+        {
+          "id": "b",
+          "text": "紫色"
+        },
+        {
+          "id": "c",
+          "text": "黑色"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：黄色。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g02-0012",
+      "subject": "en",
+      "grade": 2,
+      "knowledge_id": "en.g02.单词认读",
+      "type": "single_choice",
+      "type_label": "单词认读",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "seven 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "七"
+        },
+        {
+          "id": "b",
+          "text": "六"
+        },
+        {
+          "id": "c",
+          "text": "八"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：七。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g02-0013",
+      "subject": "en",
+      "grade": 2,
+      "knowledge_id": "en.g02.单词认读",
+      "type": "single_choice",
+      "type_label": "单词认读",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "bag 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "包"
+        },
+        {
+          "id": "b",
+          "text": "帽子"
+        },
+        {
+          "id": "c",
+          "text": "鞋子"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：包。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g02-0014",
+      "subject": "en",
+      "grade": 2,
+      "knowledge_id": "en.g02.单词认读",
+      "type": "single_choice",
+      "type_label": "单词认读",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "flower 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "花"
+        },
+        {
+          "id": "b",
+          "text": "树"
+        },
+        {
+          "id": "c",
+          "text": "石头"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：花。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g02-0015",
+      "subject": "en",
+      "grade": 2,
+      "knowledge_id": "en.g02.单词认读",
+      "type": "single_choice",
+      "type_label": "单词认读",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "bread 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "面包"
+        },
+        {
+          "id": "b",
+          "text": "米饭"
+        },
+        {
+          "id": "c",
+          "text": "鸡蛋"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "意思是：面包。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g02-0016",
+      "subject": "en",
+      "grade": 2,
+      "knowledge_id": "en.g02.单词匹配",
+      "type": "image_choice",
+      "type_label": "单词匹配",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "找一找：pencil",
+      "options": [
+        {
+          "id": "a",
+          "text": "铅笔",
+          "image_key": "pencil"
+        },
+        {
+          "id": "b",
+          "text": "书",
+          "image_key": "book"
+        },
+        {
+          "id": "c",
+          "text": "杯子",
+          "image_key": "cup"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "pencil 是铅笔。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g02-0017",
+      "subject": "en",
+      "grade": 2,
+      "knowledge_id": "en.g02.单词匹配",
+      "type": "image_choice",
+      "type_label": "单词匹配",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "看图，选英语单词。",
+      "options": [
+        {
+          "id": "a",
+          "text": "umbrella"
+        },
+        {
+          "id": "b",
+          "text": "ball"
+        },
+        {
+          "id": "c",
+          "text": "flower"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "umbrella 是雨伞。",
+      "image_key": "umbrella",
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g02-0018",
+      "subject": "en",
+      "grade": 2,
+      "knowledge_id": "en.g02.单词匹配",
+      "type": "image_choice",
+      "type_label": "单词匹配",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "找一找：flower",
+      "options": [
+        {
+          "id": "a",
+          "text": "花",
+          "image_key": "flower"
+        },
+        {
+          "id": "b",
+          "text": "球",
+          "image_key": "ball"
+        },
+        {
+          "id": "c",
+          "text": "鸟",
+          "image_key": "bird"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "flower 是花。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g02-0019",
+      "subject": "en",
+      "grade": 2,
+      "knowledge_id": "en.g02.单词认读",
+      "type": "single_choice",
+      "type_label": "单词认读",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "window 是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "窗户"
+        },
+        {
+          "id": "b",
+          "text": "桌子"
+        },
+        {
+          "id": "c",
+          "text": "鞋子"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "window 是窗户。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g02-0020",
+      "subject": "en",
+      "grade": 2,
+      "knowledge_id": "en.g02.单词匹配",
+      "type": "single_choice",
+      "type_label": "单词匹配",
+      "difficulty": "challenge",
+      "curriculum": "unassigned",
+      "prompt": "“帽子”的英文？",
+      "options": [
+        {
+          "id": "a",
+          "text": "hat"
+        },
+        {
+          "id": "b",
+          "text": "bag"
+        },
+        {
+          "id": "c",
+          "text": "bread"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "hat 是帽子。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "en-g02-0021",
+      "subject": "en",
+      "grade": 2,
+      "knowledge_id": "en.g02.单词匹配",
+      "type": "text_entry",
+      "type_label": "单词匹配",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "书包的英文是什么？",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "schoolbag 是书包。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "schoolbag",
+        "school bag",
+        "bag",
+        "backpack"
+      ],
+      "hint_text": "常用 bag。"
+    },
+    {
+      "id": "en-g02-0022",
+      "subject": "en",
+      "grade": 2,
+      "knowledge_id": "en.g02.单词匹配",
+      "type": "text_entry",
+      "type_label": "单词匹配",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "鸟的英文是什么？",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "bird 是鸟。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "bird"
+      ],
+      "hint_text": "第1个字母是 b。"
+    },
+    {
+      "id": "en-g02-0023",
+      "subject": "en",
+      "grade": 2,
+      "knowledge_id": "en.g02.颜色单词",
+      "type": "text_entry",
+      "type_label": "颜色单词",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "黄色的英文是什么？",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "yellow 是黄色。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "yellow"
+      ],
+      "hint_text": "第1个字母是 y。"
     }
   ]
 }

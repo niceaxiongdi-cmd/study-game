@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "bank_version": "0.4.0-draft",
+  "bank_version": "0.6.1-draft",
   "questions": [
     {
       "id": "math-g03-0001",
@@ -211,6 +211,459 @@
       "image_key": null,
       "audio_key": null,
       "status": "draft"
+    },
+    {
+      "id": "math-g03-0008",
+      "subject": "math",
+      "grade": 3,
+      "knowledge_id": "math.g03.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "24 ÷ 6 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "24 ÷ 6 = 4。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g03-0009",
+      "subject": "math",
+      "grade": 3,
+      "knowledge_id": "math.g03.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "30 ÷ 6 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "30 ÷ 6 = 5。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g03-0010",
+      "subject": "math",
+      "grade": 3,
+      "knowledge_id": "math.g03.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "36 ÷ 6 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "36 ÷ 6 = 6。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g03-0011",
+      "subject": "math",
+      "grade": 3,
+      "knowledge_id": "math.g03.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "42 ÷ 6 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "42 ÷ 6 = 7。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g03-0012",
+      "subject": "math",
+      "grade": 3,
+      "knowledge_id": "math.g03.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "48 ÷ 6 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "48 ÷ 6 = 8。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g03-0013",
+      "subject": "math",
+      "grade": 3,
+      "knowledge_id": "math.g03.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "54 ÷ 6 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "54 ÷ 6 = 9。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g03-0014",
+      "subject": "math",
+      "grade": 3,
+      "knowledge_id": "math.g03.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "60 ÷ 6 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "60 ÷ 6 = 10。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g03-0015",
+      "subject": "math",
+      "grade": 3,
+      "knowledge_id": "math.g03.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "66 ÷ 6 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "66 ÷ 6 = 11。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g03-0016",
+      "subject": "math",
+      "grade": 3,
+      "knowledge_id": "math.g03.算式填空",
+      "type": "number_fill",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "32 × 3 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "96"
+        },
+        {
+          "id": "b",
+          "text": "86"
+        },
+        {
+          "id": "c",
+          "text": "106"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "30×3+2×3=96。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g03-0017",
+      "subject": "math",
+      "grade": 3,
+      "knowledge_id": "math.g03.算式填空",
+      "type": "number_fill",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "48 ÷ 8 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "8×6=48。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g03-0018",
+      "subject": "math",
+      "grade": 3,
+      "knowledge_id": "math.g03.周长",
+      "type": "number_fill",
+      "type_label": "周长",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "长6厘米、宽4厘米的长方形周长是___厘米。",
+      "options": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "24"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "（6+4）×2=20。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g03-0019",
+      "subject": "math",
+      "grade": 3,
+      "knowledge_id": "math.g03.算式填空",
+      "type": "number_fill",
+      "type_label": "算式填空",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "125 × 4 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "500"
+        },
+        {
+          "id": "b",
+          "text": "400"
+        },
+        {
+          "id": "c",
+          "text": "450"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "125×4=500。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g03-0020",
+      "subject": "math",
+      "grade": 3,
+      "knowledge_id": "math.g03.应用题",
+      "type": "number_fill",
+      "type_label": "应用题",
+      "difficulty": "challenge",
+      "curriculum": "unassigned",
+      "prompt": "96本书平均放在8个箱子，每箱___本。",
+      "options": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "96÷8=12。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g03-0021",
+      "subject": "math",
+      "grade": 3,
+      "knowledge_id": "math.g03.算式填空",
+      "type": "number_entry",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "23 × 4 =（ ）",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "答案是：92。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "92"
+      ],
+      "hint_text": "20×4，再加3×4。"
+    },
+    {
+      "id": "math-g03-0022",
+      "subject": "math",
+      "grade": 3,
+      "knowledge_id": "math.g03.算式填空",
+      "type": "number_entry",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "72 ÷ 9 =（ ）",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "答案是：8。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "8"
+      ],
+      "hint_text": "想一想9乘几等于72。"
+    },
+    {
+      "id": "math-g03-0023",
+      "subject": "math",
+      "grade": 3,
+      "knowledge_id": "math.g03.算式填空",
+      "type": "number_entry",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "45 + 37 =（ ）",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "答案是：82。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "82"
+      ],
+      "hint_text": "十位和个位分别相加。"
     }
   ]
 }

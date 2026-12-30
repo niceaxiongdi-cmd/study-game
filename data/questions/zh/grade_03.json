@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "bank_version": "0.4.0-draft",
+  "bank_version": "0.6.1-draft",
   "questions": [
     {
       "id": "zh-g03-0001",
@@ -211,6 +211,459 @@
       "image_key": null,
       "audio_key": null,
       "status": "draft"
+    },
+    {
+      "id": "zh-g03-0008",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘安静’的反义词是___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "吵闹"
+        },
+        {
+          "id": "b",
+          "text": "温柔"
+        },
+        {
+          "id": "c",
+          "text": "明亮"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“吵闹”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g03-0009",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘欣赏’与___意思相近。",
+      "options": [
+        {
+          "id": "a",
+          "text": "观赏"
+        },
+        {
+          "id": "b",
+          "text": "责备"
+        },
+        {
+          "id": "c",
+          "text": "丢弃"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“观赏”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g03-0010",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "一___清泉。",
+      "options": [
+        {
+          "id": "a",
+          "text": "眼"
+        },
+        {
+          "id": "b",
+          "text": "本"
+        },
+        {
+          "id": "c",
+          "text": "把"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“眼”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g03-0011",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "他把教室打扫得___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "干干净净"
+        },
+        {
+          "id": "b",
+          "text": "弯弯曲曲"
+        },
+        {
+          "id": "c",
+          "text": "摇摇晃晃"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“干干净净”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g03-0012",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "大雨___地落下来。",
+      "options": [
+        {
+          "id": "a",
+          "text": "哗哗"
+        },
+        {
+          "id": "b",
+          "text": "叮叮"
+        },
+        {
+          "id": "c",
+          "text": "喵喵"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“哗哗”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g03-0013",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘飞快’表示速度___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "很快"
+        },
+        {
+          "id": "b",
+          "text": "很慢"
+        },
+        {
+          "id": "c",
+          "text": "不变"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“很快”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g03-0014",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "因为下雨了，___带伞。",
+      "options": [
+        {
+          "id": "a",
+          "text": "所以"
+        },
+        {
+          "id": "b",
+          "text": "但是"
+        },
+        {
+          "id": "c",
+          "text": "或者"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“所以”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g03-0015",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘诚实’指___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "不说谎"
+        },
+        {
+          "id": "b",
+          "text": "不睡觉"
+        },
+        {
+          "id": "c",
+          "text": "不吃饭"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“不说谎”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g03-0016",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.选词填空",
+      "type": "word_fill",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "晨光___洒进窗户。",
+      "options": [
+        {
+          "id": "a",
+          "text": "轻轻地"
+        },
+        {
+          "id": "b",
+          "text": "沉重地"
+        },
+        {
+          "id": "c",
+          "text": "拥挤地"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "轻轻地形容动作柔和。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g03-0017",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.选词填空",
+      "type": "word_fill",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "小树在雨后___长大。",
+      "options": [
+        {
+          "id": "a",
+          "text": "慢慢地"
+        },
+        {
+          "id": "b",
+          "text": "突然地"
+        },
+        {
+          "id": "c",
+          "text": "马上就"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "小树生长需要时间。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g03-0018",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.成语",
+      "type": "word_fill",
+      "type_label": "成语",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "‘兴高采烈’形容___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "很高兴"
+        },
+        {
+          "id": "b",
+          "text": "很伤心"
+        },
+        {
+          "id": "c",
+          "text": "很害怕"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "兴高采烈形容情绪高涨。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g03-0019",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.关联词",
+      "type": "word_fill",
+      "type_label": "关联词",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "因为天气变冷，___穿上外套。",
+      "options": [
+        {
+          "id": "a",
+          "text": "所以"
+        },
+        {
+          "id": "b",
+          "text": "却"
+        },
+        {
+          "id": "c",
+          "text": "或者"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "因为和所以表示因果。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g03-0020",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.成语",
+      "type": "word_fill",
+      "type_label": "成语",
+      "difficulty": "challenge",
+      "curriculum": "unassigned",
+      "prompt": "‘一望无际’适合形容___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "大草原"
+        },
+        {
+          "id": "b",
+          "text": "小书桌"
+        },
+        {
+          "id": "c",
+          "text": "一支笔"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "一望无际指看不到边。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g03-0021",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.反义词",
+      "type": "text_entry",
+      "type_label": "反义词",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘明亮’相反的词：昏（ ）。",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "昏暗表示光线不足。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "暗"
+      ],
+      "hint_text": "想一想没有光的样子。"
+    },
+    {
+      "id": "zh-g03-0022",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.关联词",
+      "type": "text_entry",
+      "type_label": "关联词",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "因为天气冷，（ ）穿上外套。",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "因为……所以……表示因果。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "所以"
+      ],
+      "hint_text": "和“因为”搭配。"
+    },
+    {
+      "id": "zh-g03-0023",
+      "subject": "zh",
+      "grade": 3,
+      "knowledge_id": "zh.g03.量词",
+      "type": "text_entry",
+      "type_label": "量词",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "泉水涌出的地方叫泉（ ）。",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "泉眼是泉水涌出的地方。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "眼"
+      ],
+      "hint_text": "和眼睛的‘眼’一样。"
     }
   ]
 }

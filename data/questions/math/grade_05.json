@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "bank_version": "0.4.0-draft",
+  "bank_version": "0.6.1-draft",
   "questions": [
     {
       "id": "math-g05-0001",
@@ -211,6 +211,459 @@
       "image_key": null,
       "audio_key": null,
       "status": "draft"
+    },
+    {
+      "id": "math-g05-0008",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "1.0 + 0.5 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "1.5"
+        },
+        {
+          "id": "b",
+          "text": "2.5"
+        },
+        {
+          "id": "c",
+          "text": "3.5"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "1.0 + 0.5 = 1.5。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g05-0009",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "1.1 + 0.5 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "1.6"
+        },
+        {
+          "id": "b",
+          "text": "2.6"
+        },
+        {
+          "id": "c",
+          "text": "3.6"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "1.1 + 0.5 = 1.6。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g05-0010",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "1.2 + 0.5 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "1.7"
+        },
+        {
+          "id": "b",
+          "text": "2.7"
+        },
+        {
+          "id": "c",
+          "text": "3.7"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "1.2 + 0.5 = 1.7。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g05-0011",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "1.3 + 0.5 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "1.8"
+        },
+        {
+          "id": "b",
+          "text": "2.8"
+        },
+        {
+          "id": "c",
+          "text": "3.8"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "1.3 + 0.5 = 1.8。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g05-0012",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "1.4 + 0.5 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "1.9"
+        },
+        {
+          "id": "b",
+          "text": "2.9"
+        },
+        {
+          "id": "c",
+          "text": "3.9"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "1.4 + 0.5 = 1.9。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g05-0013",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "1.5 + 0.5 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "2.0"
+        },
+        {
+          "id": "b",
+          "text": "3.0"
+        },
+        {
+          "id": "c",
+          "text": "4.0"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "1.5 + 0.5 = 2.0。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g05-0014",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "1.6 + 0.5 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "2.1"
+        },
+        {
+          "id": "b",
+          "text": "3.1"
+        },
+        {
+          "id": "c",
+          "text": "4.1"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "1.6 + 0.5 = 2.1。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g05-0015",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "1.7 + 0.5 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "2.2"
+        },
+        {
+          "id": "b",
+          "text": "3.2"
+        },
+        {
+          "id": "c",
+          "text": "4.2"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "1.7 + 0.5 = 2.2。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g05-0016",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.算式填空",
+      "type": "number_fill",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "2.4 × 5 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "2.4×5=12。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g05-0017",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.算式填空",
+      "type": "number_fill",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "6.3 ÷ 0.9 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "63÷9=7。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g05-0018",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.方程",
+      "type": "number_fill",
+      "type_label": "方程",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "2x = 18，x = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "等式两边同时除以2。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g05-0019",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.面积",
+      "type": "number_fill",
+      "type_label": "面积",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "面积为36平方米的平行四边形，底9米，高___米。",
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "36÷9=4。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g05-0020",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.算式填空",
+      "type": "number_fill",
+      "type_label": "算式填空",
+      "difficulty": "challenge",
+      "curriculum": "unassigned",
+      "prompt": "3.2 × 1.5 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "4.8"
+        },
+        {
+          "id": "b",
+          "text": "5.8"
+        },
+        {
+          "id": "c",
+          "text": "4.2"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "32×15=480，小数点移动两位。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g05-0021",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.算式填空",
+      "type": "number_entry",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "3.6 × 2 =（ ）",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "答案是：7.2。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "7.2"
+      ],
+      "hint_text": "先用36×2，再放回小数点。"
+    },
+    {
+      "id": "math-g05-0022",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.算式填空",
+      "type": "number_entry",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "x + 8 = 15，x =（ ）",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "答案是：7。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "7"
+      ],
+      "hint_text": "等式两边同时减8。"
+    },
+    {
+      "id": "math-g05-0023",
+      "subject": "math",
+      "grade": 5,
+      "knowledge_id": "math.g05.算式填空",
+      "type": "number_entry",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "4.8 ÷ 0.6 =（ ）",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "答案是：8。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "8"
+      ],
+      "hint_text": "被除数、除数同时乘10。"
     }
   ]
 }

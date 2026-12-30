@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "bank_version": "0.4.0-draft",
+  "bank_version": "0.6.1-draft",
   "questions": [
     {
       "id": "math-g04-0001",
@@ -211,6 +211,459 @@
       "image_key": null,
       "audio_key": null,
       "status": "draft"
+    },
+    {
+      "id": "math-g04-0008",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "125 × 8 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "1000"
+        },
+        {
+          "id": "b",
+          "text": "1001"
+        },
+        {
+          "id": "c",
+          "text": "1002"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "125 × 8 = 1000。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g04-0009",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "150 × 8 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "1200"
+        },
+        {
+          "id": "b",
+          "text": "1201"
+        },
+        {
+          "id": "c",
+          "text": "1202"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "150 × 8 = 1200。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g04-0010",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "175 × 8 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "1400"
+        },
+        {
+          "id": "b",
+          "text": "1401"
+        },
+        {
+          "id": "c",
+          "text": "1402"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "175 × 8 = 1400。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g04-0011",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "200 × 8 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "1600"
+        },
+        {
+          "id": "b",
+          "text": "1601"
+        },
+        {
+          "id": "c",
+          "text": "1602"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "200 × 8 = 1600。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g04-0012",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "225 × 8 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "1800"
+        },
+        {
+          "id": "b",
+          "text": "1801"
+        },
+        {
+          "id": "c",
+          "text": "1802"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "225 × 8 = 1800。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g04-0013",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "250 × 8 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "2000"
+        },
+        {
+          "id": "b",
+          "text": "2001"
+        },
+        {
+          "id": "c",
+          "text": "2002"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "250 × 8 = 2000。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g04-0014",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "275 × 8 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "2200"
+        },
+        {
+          "id": "b",
+          "text": "2201"
+        },
+        {
+          "id": "c",
+          "text": "2202"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "275 × 8 = 2200。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g04-0015",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.算式填空",
+      "type": "single_choice",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "300 × 8 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "2400"
+        },
+        {
+          "id": "b",
+          "text": "2401"
+        },
+        {
+          "id": "c",
+          "text": "2402"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "300 × 8 = 2400。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g04-0016",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.算式填空",
+      "type": "number_fill",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "240 ÷ 12 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "24"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "12×20=240。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g04-0017",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.算式填空",
+      "type": "number_fill",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "3.5 + 1.2 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "4.7"
+        },
+        {
+          "id": "b",
+          "text": "4.5"
+        },
+        {
+          "id": "c",
+          "text": "5.7"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "小数点对齐相加。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g04-0018",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.算式填空",
+      "type": "number_fill",
+      "type_label": "算式填空",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "7.6 - 2.8 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "4.8"
+        },
+        {
+          "id": "b",
+          "text": "5.2"
+        },
+        {
+          "id": "c",
+          "text": "4.2"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "7.6-2.8=4.8。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g04-0019",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.算式填空",
+      "type": "number_fill",
+      "type_label": "算式填空",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "25 × 36 = ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "900"
+        },
+        {
+          "id": "b",
+          "text": "800"
+        },
+        {
+          "id": "c",
+          "text": "750"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "25×4×9=900。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g04-0020",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.面积",
+      "type": "number_fill",
+      "type_label": "面积",
+      "difficulty": "challenge",
+      "curriculum": "unassigned",
+      "prompt": "一块长12米、宽8米的地，面积___平方米。",
+      "options": [
+        {
+          "id": "a",
+          "text": "96"
+        },
+        {
+          "id": "b",
+          "text": "40"
+        },
+        {
+          "id": "c",
+          "text": "80"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "12×8=96。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "math-g04-0021",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.算式填空",
+      "type": "number_entry",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "3.8 + 2.5 =（ ）",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "答案是：6.3。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "6.3"
+      ],
+      "hint_text": "小数点要对齐。"
+    },
+    {
+      "id": "math-g04-0022",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.算式填空",
+      "type": "number_entry",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "125 × 8 =（ ）",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "答案是：1000。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "1000"
+      ],
+      "hint_text": "125乘8。"
+    },
+    {
+      "id": "math-g04-0023",
+      "subject": "math",
+      "grade": 4,
+      "knowledge_id": "math.g04.算式填空",
+      "type": "number_entry",
+      "type_label": "算式填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "96 ÷ 12 =（ ）",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "答案是：8。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "8"
+      ],
+      "hint_text": "想一想12乘几等于96。"
     }
   ]
 }

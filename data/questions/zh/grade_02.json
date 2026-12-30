@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "bank_version": "0.4.0-draft",
+  "bank_version": "0.6.1-draft",
   "questions": [
     {
       "id": "zh-g02-0001",
@@ -211,6 +211,465 @@
       "image_key": null,
       "audio_key": null,
       "status": "draft"
+    },
+    {
+      "id": "zh-g02-0008",
+      "subject": "zh",
+      "grade": 2,
+      "knowledge_id": "zh.g02.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "一___树。",
+      "options": [
+        {
+          "id": "a",
+          "text": "棵"
+        },
+        {
+          "id": "b",
+          "text": "张"
+        },
+        {
+          "id": "c",
+          "text": "条"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“棵”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g02-0009",
+      "subject": "zh",
+      "grade": 2,
+      "knowledge_id": "zh.g02.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "太阳出来了，天气很___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "晴朗"
+        },
+        {
+          "id": "b",
+          "text": "寒冷"
+        },
+        {
+          "id": "c",
+          "text": "安静"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“晴朗”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g02-0010",
+      "subject": "zh",
+      "grade": 2,
+      "knowledge_id": "zh.g02.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "小明把书放___书包里。",
+      "options": [
+        {
+          "id": "a",
+          "text": "进"
+        },
+        {
+          "id": "b",
+          "text": "出"
+        },
+        {
+          "id": "c",
+          "text": "上"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“进”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g02-0011",
+      "subject": "zh",
+      "grade": 2,
+      "knowledge_id": "zh.g02.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "花儿开了，散发出___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "香味"
+        },
+        {
+          "id": "b",
+          "text": "声音"
+        },
+        {
+          "id": "c",
+          "text": "颜色"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“香味”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g02-0012",
+      "subject": "zh",
+      "grade": 2,
+      "knowledge_id": "zh.g02.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "小狗摇着___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "尾巴"
+        },
+        {
+          "id": "b",
+          "text": "翅膀"
+        },
+        {
+          "id": "c",
+          "text": "鱼鳍"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“尾巴”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g02-0013",
+      "subject": "zh",
+      "grade": 2,
+      "knowledge_id": "zh.g02.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "他认真地___作业。",
+      "options": [
+        {
+          "id": "a",
+          "text": "写"
+        },
+        {
+          "id": "b",
+          "text": "唱"
+        },
+        {
+          "id": "c",
+          "text": "踢"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“写”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g02-0014",
+      "subject": "zh",
+      "grade": 2,
+      "knowledge_id": "zh.g02.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "小河的水向前___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "流"
+        },
+        {
+          "id": "b",
+          "text": "飞"
+        },
+        {
+          "id": "c",
+          "text": "跑"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“流”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g02-0015",
+      "subject": "zh",
+      "grade": 2,
+      "knowledge_id": "zh.g02.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "与‘高’相反的是___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "低"
+        },
+        {
+          "id": "b",
+          "text": "大"
+        },
+        {
+          "id": "c",
+          "text": "近"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“低”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g02-0016",
+      "subject": "zh",
+      "grade": 2,
+      "knowledge_id": "zh.g02.量词",
+      "type": "image_choice",
+      "type_label": "量词",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "看图：一___铅笔。",
+      "options": [
+        {
+          "id": "a",
+          "text": "支"
+        },
+        {
+          "id": "b",
+          "text": "本"
+        },
+        {
+          "id": "c",
+          "text": "只"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "一支铅笔。",
+      "image_key": "pencil",
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g02-0017",
+      "subject": "zh",
+      "grade": 2,
+      "knowledge_id": "zh.g02.看图识字",
+      "type": "image_choice",
+      "type_label": "看图识字",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "哪张图是一本书？",
+      "options": [
+        {
+          "id": "a",
+          "text": "书",
+          "image_key": "book"
+        },
+        {
+          "id": "b",
+          "text": "杯子",
+          "image_key": "cup"
+        },
+        {
+          "id": "c",
+          "text": "花",
+          "image_key": "flower"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这是一本书。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g02-0018",
+      "subject": "zh",
+      "grade": 2,
+      "knowledge_id": "zh.g02.看图识字",
+      "type": "image_choice",
+      "type_label": "看图识字",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "看图：小鸟用翅膀___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "飞翔"
+        },
+        {
+          "id": "b",
+          "text": "游泳"
+        },
+        {
+          "id": "c",
+          "text": "奔跑"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "小鸟有翅膀，可以飞翔。",
+      "image_key": "bird",
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g02-0019",
+      "subject": "zh",
+      "grade": 2,
+      "knowledge_id": "zh.g02.选词填空",
+      "type": "word_fill",
+      "type_label": "选词填空",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "窗外的雨渐渐___了。",
+      "options": [
+        {
+          "id": "a",
+          "text": "停"
+        },
+        {
+          "id": "b",
+          "text": "吃"
+        },
+        {
+          "id": "c",
+          "text": "读"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "雨渐渐停了。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g02-0020",
+      "subject": "zh",
+      "grade": 2,
+      "knowledge_id": "zh.g02.反义词",
+      "type": "word_fill",
+      "type_label": "反义词",
+      "difficulty": "challenge",
+      "curriculum": "unassigned",
+      "prompt": "与‘粗心’相反的是___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "细心"
+        },
+        {
+          "id": "b",
+          "text": "大声"
+        },
+        {
+          "id": "c",
+          "text": "开心"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "细心表示注意细节。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g02-0021",
+      "subject": "zh",
+      "grade": 2,
+      "knowledge_id": "zh.g02.量词",
+      "type": "text_entry",
+      "type_label": "量词",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "一（ ）铅笔。",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "一支铅笔。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "支",
+        "枝"
+      ],
+      "hint_text": "细长的笔常用这个量词。"
+    },
+    {
+      "id": "zh-g02-0022",
+      "subject": "zh",
+      "grade": 2,
+      "knowledge_id": "zh.g02.反义词",
+      "type": "text_entry",
+      "type_label": "反义词",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "“高”的反义词是（ ）。",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "高可以与低、矮相对。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "低",
+        "矮"
+      ],
+      "hint_text": "想一想相反的高度。"
+    },
+    {
+      "id": "zh-g02-0023",
+      "subject": "zh",
+      "grade": 2,
+      "knowledge_id": "zh.g02.选字填空",
+      "type": "text_entry",
+      "type_label": "选字填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "下雨了，出门要带雨（ ）。",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "雨伞可以挡雨。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "伞",
+        "傘"
+      ],
+      "hint_text": "用来挡雨。"
     }
   ]
 }

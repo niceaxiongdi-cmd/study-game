@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "bank_version": "0.4.0-draft",
+  "bank_version": "0.6.1-draft",
   "questions": [
     {
       "id": "zh-g06-0001",
@@ -211,6 +211,464 @@
       "image_key": null,
       "audio_key": null,
       "status": "draft"
+    },
+    {
+      "id": "zh-g06-0008",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘锲而不舍’强调___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "坚持不放弃"
+        },
+        {
+          "id": "b",
+          "text": "随意改变"
+        },
+        {
+          "id": "c",
+          "text": "立刻成功"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“坚持不放弃”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g06-0009",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘身临其境’形容___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "仿佛亲身经历"
+        },
+        {
+          "id": "b",
+          "text": "远离现场"
+        },
+        {
+          "id": "c",
+          "text": "只看标题"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“仿佛亲身经历”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g06-0010",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘与其等待，不如行动’表达___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "选择行动"
+        },
+        {
+          "id": "b",
+          "text": "继续等待"
+        },
+        {
+          "id": "c",
+          "text": "拒绝行动"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“选择行动”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g06-0011",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘言简意赅’形容___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "语言简洁而完整"
+        },
+        {
+          "id": "b",
+          "text": "语言冗长"
+        },
+        {
+          "id": "c",
+          "text": "没有内容"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“语言简洁而完整”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g06-0012",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘一滴水可见太阳的光辉’可理解为___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "小事能体现大意义"
+        },
+        {
+          "id": "b",
+          "text": "水会发光"
+        },
+        {
+          "id": "c",
+          "text": "太阳很小"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“小事能体现大意义”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g06-0013",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘只有认真复习，___能巩固知识。’",
+      "options": [
+        {
+          "id": "a",
+          "text": "才"
+        },
+        {
+          "id": "b",
+          "text": "就"
+        },
+        {
+          "id": "c",
+          "text": "也"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“才”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g06-0014",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘精益求精’意味着___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "追求更好"
+        },
+        {
+          "id": "b",
+          "text": "满足现状"
+        },
+        {
+          "id": "c",
+          "text": "忽略细节"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“追求更好”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g06-0015",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.选词填空",
+      "type": "single_choice",
+      "type_label": "选词填空",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘欣欣向荣’形容___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "蓬勃发展"
+        },
+        {
+          "id": "b",
+          "text": "逐渐衰退"
+        },
+        {
+          "id": "c",
+          "text": "没有变化"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "这里应选“蓬勃发展”。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g06-0016",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.近反义词",
+      "type": "word_fill",
+      "type_label": "近反义词",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘严谨’的反义词是___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "草率"
+        },
+        {
+          "id": "b",
+          "text": "细致"
+        },
+        {
+          "id": "c",
+          "text": "周密"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "草率指做事不认真。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g06-0017",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.成语",
+      "type": "word_fill",
+      "type_label": "成语",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘恰到好处’指___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "十分合适"
+        },
+        {
+          "id": "b",
+          "text": "过分复杂"
+        },
+        {
+          "id": "c",
+          "text": "完全不够"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "恰到好处表示程度适中。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g06-0018",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.关联词",
+      "type": "word_fill",
+      "type_label": "关联词",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "‘无论遇到什么困难，___不轻言放弃。’",
+      "options": [
+        {
+          "id": "a",
+          "text": "都"
+        },
+        {
+          "id": "b",
+          "text": "才"
+        },
+        {
+          "id": "c",
+          "text": "却"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "无论与都组成条件关系。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g06-0019",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.句意",
+      "type": "word_fill",
+      "type_label": "句意",
+      "difficulty": "intermediate",
+      "curriculum": "unassigned",
+      "prompt": "‘为了实现目标，他日复一日地训练。’体现___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "执着"
+        },
+        {
+          "id": "b",
+          "text": "犹豫"
+        },
+        {
+          "id": "c",
+          "text": "懒散"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "重复努力体现坚持。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g06-0020",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.句意",
+      "type": "word_fill",
+      "type_label": "句意",
+      "difficulty": "challenge",
+      "curriculum": "unassigned",
+      "prompt": "‘纸上得来终觉浅，绝知此事要躬行’强调___。",
+      "options": [
+        {
+          "id": "a",
+          "text": "亲身实践"
+        },
+        {
+          "id": "b",
+          "text": "只读书本"
+        },
+        {
+          "id": "c",
+          "text": "停止学习"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "亲身实践能够加深理解。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft"
+    },
+    {
+      "id": "zh-g06-0021",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.关联词",
+      "type": "text_entry",
+      "type_label": "关联词",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "与其等待，（ ）行动。",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "与其……不如……表示取舍。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "不如"
+      ],
+      "hint_text": "表达更好的选择。"
+    },
+    {
+      "id": "zh-g06-0022",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.成语",
+      "type": "text_entry",
+      "type_label": "成语",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘锲而不舍’的‘舍’在这里表示（ ）。",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "锲而不舍表示坚持不放弃。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "放弃",
+        "舍弃",
+        "捨棄",
+        "拋棄",
+        "抛弃"
+      ],
+      "hint_text": "想一想：不舍就是不停止。"
+    },
+    {
+      "id": "zh-g06-0023",
+      "subject": "zh",
+      "grade": 6,
+      "knowledge_id": "zh.g06.修辞",
+      "type": "text_entry",
+      "type_label": "修辞",
+      "difficulty": "basic",
+      "curriculum": "unassigned",
+      "prompt": "‘太阳微笑着露出脸庞’使用哪种修辞？",
+      "options": [],
+      "correct_option_id": "",
+      "explanation": "这是拟人。",
+      "image_key": null,
+      "audio_key": null,
+      "status": "draft",
+      "accepted_answers": [
+        "拟人",
+        "擬人"
+      ],
+      "hint_text": "给太阳人的动作。"
     }
   ]
 }
