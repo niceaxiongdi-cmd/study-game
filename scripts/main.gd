@@ -35,6 +35,7 @@ var time = 0.0
 var enemies = []
 var particles = []
 var mode = "quiz"
+var feedback_correct = false
 var quiz = {}
 var subjects = []
 var used_prompts = []
@@ -222,6 +223,7 @@ func open_quiz() -> void:
 
 func show_question() -> void:
 	mode = "quiz"
+	feedback_correct = false
 	# 每次重试也会打乱选项位置，避免通过按钮位置记忆。
 	var solution = quiz["options"][quiz["answer"]]
 	quiz["options"].shuffle()
@@ -257,8 +259,11 @@ func use_hint() -> void:
 func answer(index: int) -> void:
 	if mode != "quiz":
 		return
+	if index < 0 or index >= quiz["options"].size() or quiz["options"][index] == hidden_option:
+		return
 	mode = "feedback"
 	var correct: bool = index == quiz["answer"]
+	feedback_correct = correct
 	clear_content()
 	if correct:
 		completed += 1
@@ -282,9 +287,16 @@ func answer(index: int) -> void:
 	if correct:
 		add_button("继续冒险", after_feedback)
 	else:
-		add_button("我学会了，重新选择", show_question)
+		add_button("我学会了，重新选择", retry_question)
+
+func retry_question() -> void:
+	if mode != "feedback" or feedback_correct:
+		return
+	show_question()
 
 func after_feedback() -> void:
+	if mode != "feedback" or not feedback_correct:
+		return
 	if not enemies.is_empty():
 		open_quiz()
 		return
